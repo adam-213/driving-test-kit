@@ -49,5 +49,8 @@ assert.deepStrictEqual(original,E.sample(base,{count:40,seed:'original-mode'}));
 assert.equal(bank.metadata.distractor_count,5704);assert.equal(reviewed,bank.metadata.quiz_ready_count);assert.equal(flagged,bank.metadata.needs_review_count);
 assert(byId.get('pdf-09-135').ready_for_quiz);assert(byId.get('2159').ready_for_quiz);
 assert.equal(bank.metadata.confirmed_exclusion_count,6);assert.equal(bank.metadata.pending_user_review_count,0);
+const lawNotes=require('../data/law_changes.json').notes;
+assert.deepEqual(bank.questions.filter(q=>q.law_change_note).map(q=>q.id).sort(),Object.keys(lawNotes).map(id=>'pdf-'+id).sort());
+for(const id of Object.keys(lawNotes))assert.equal(bank.pdf_questions.find(q=>q.id===id).law_change_note,lawNotes[id]);
 for(const id of ['pdf-07-036','pdf-08-005','pdf-08-006'])assert(byId.get(id).practice_note.includes('výnimky'));
 console.log(`PASS: 1427 questions; 5704 distractors with explicit two-option exceptions; immutable source keys; full PDF coverage; ${reviewed} ready / ${flagged} excluded or pending; 250 balanced tests; original mode and reference regression.`);

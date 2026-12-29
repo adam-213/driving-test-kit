@@ -72,6 +72,12 @@ def main(authoring):
         matrix=TfidfVectorizer(analyzer='char_wb',ngram_range=(3,5),min_df=2,sublinear_tf=True).fit_transform([q['question']+' '+q['answer'] for q in subset])
         labels=KMeans(n_clusters=max(1,min(12,len(subset)//25)),random_state=42,n_init=10).fit_predict(matrix);sims=(matrix@matrix.T).toarray()
         for i,q in enumerate(subset):q['cluster']=int(labels[i]);q['similar_ids']=[subset[j]['id'] for j in range(len(subset)) if j!=i and sims[i,j]>=.75]
+    law_notes=json.loads((ROOT/'data/law_changes.json').read_text(encoding='utf-8'))['notes']
+    assert set(law_notes)<=set(pdfs),('unknown PDF rows in law_changes.json',set(law_notes)-set(pdfs))
+    for uid,note in law_notes.items():pdfs[uid]['law_change_note']=note
+    # Only PDF-only questions: public questions carry the ministry's own current wording.
+    for q in expanded:
+        if q['kind']=='pdf' and q['pdf_matches'][0] in law_notes:q['law_change_note']=law_notes[q['pdf_matches'][0]]
     for p in base['pdf_questions']:
         p['expanded_matches']=[q['id'] for q in expanded if p['id'] in q['pdf_matches']]
         assert p['expanded_matches'],('uncovered PDF row',p['id'])

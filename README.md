@@ -53,6 +53,10 @@ Image paths are relative to this kit folder. Keep `images/` and `official_images
 
 When building another test app, select only `ready_for_quiz: true` rows, preserve the keyed correct answer, sample two distinct distractors from four (or use both in a two-option record), then shuffle all three choices. Respect category filters and topic proportions. The source PDF is a March 2023 snapshot and is not a live database.
 
+## Law-change markers
+
+Eight PDF-only questions no longer match the law in force since 1 September 2026 (Act 131/2026). They stay in the tests and are still scored against the PDF answer, but carry a visible “Zmena zákona” marker; the explanation appears after submission. The PDF browser marks them too. Notes live in `data/law_changes.json`, keyed by PDF row. After editing, run `integrate_distractors.py` and `build_html.py`. This was a targeted check, not a full current-law audit. The workbook and CSV do not carry these markers.
+
 ## Topic proportions
 
 | Topic | PDF rows | Questions in a 40-question test | Points each |

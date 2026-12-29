@@ -80,3 +80,8 @@ The earlier visual-browser limitation remains: DOM behavior has been checked; la
 - Fixed: moving between questions left small screens scrolled partway down the next one; the question grid appeared above the question on phones; choosing an answer dropped keyboard focus; side-by-side cards were misaligned; Slovak plurals for question counts.
 - `build_html.py` now produces identical output for identical input, and also builds `index.html` for web hosting.
 - Questions, answers and sampling are unchanged. All four regression scripts pass.
+
+## Revision 7 — 29 December 2026: law-change markers
+
+- Compared topics affected by Act 131/2026 with the consolidated Act 8/2009. Eight PDF-only questions have outdated answers: 01-015, 01-188, 01-363, 01-364, 01-446, 01-459, 01-462 and 02-058. They are marked in the app, not removed; keys and scoring are unchanged.
+- The 90-of-100 pass mark was confirmed in § 18(14) of Decree 9/2009. The app does not reproduce the reserved questions for categories C and D in § 18(5)–(7).

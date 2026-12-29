@@ -27961,7 +27961,8 @@
       "ready_for_quiz": true,
       "review_image_inspected": false,
       "cluster": 7,
-      "similar_ids": []
+      "similar_ids": [],
+      "law_change_note": "Samovyvažovacie vozidlo a kolobežka s pomocným motorčekom sú po novom „malé elektrické vozidlá“ a bicykel s pomocným motorčekom má vlastnú definíciu (§ 2 ods. 2). Medzi nemotorové vozidlá podľa novej definície nepatria."
     },
     {
       "id": "pdf-01-018",
@@ -32912,7 +32913,8 @@
       "ready_for_quiz": true,
       "review_image_inspected": false,
       "cluster": 3,
-      "similar_ids": []
+      "similar_ids": [],
+      "law_change_note": "Zákaz na križovatke s riadenou premávkou sa už vzťahuje len na cúvanie (§ 22 ods. 5). Zákaz otáčania sa z tohto ustanovenia vypustil."
     },
     {
       "id": "pdf-01-190",
@@ -37476,7 +37478,8 @@
       "cluster": 6,
       "similar_ids": [
         "pdf-01-364"
-      ]
+      ],
+      "law_change_note": "Zákaz jazdy v nedeľu a v posledný deň pracovného pokoja platí po novom od 06.00 do 22.00 hodín, nie od 00.00 (§ 39 ods. 1)."
     },
     {
       "id": "pdf-01-364",
@@ -37559,7 +37562,8 @@
       "cluster": 6,
       "similar_ids": [
         "pdf-01-363"
-      ]
+      ],
+      "law_change_note": "Zákaz jazdy v nedeľu a v posledný deň pracovného pokoja platí po novom od 06.00 do 22.00 hodín, nie od 00.00 (§ 39 ods. 1)."
     },
     {
       "id": "pdf-01-365",
@@ -40652,7 +40656,8 @@
       "ready_for_quiz": true,
       "review_image_inspected": false,
       "cluster": 9,
-      "similar_ids": []
+      "similar_ids": [],
+      "law_change_note": "Výnimka pre samovyvažovacie vozidlá zanikla. Priechod pre chodcov smie okrem chodcov používať len automatizované doručovacie vozidlo (§ 53 ods. 2 a § 55b ods. 2)."
     },
     {
       "id": "pdf-01-456",
@@ -40960,7 +40965,8 @@
       "ready_for_quiz": true,
       "review_image_inspected": false,
       "cluster": 9,
-      "similar_ids": []
+      "similar_ids": [],
+      "law_change_note": "Samovyvažovacie vozidlo je po novom malé elektrické vozidlo. Jazdí prednostne po cyklistickom pruhu, cestičke alebo priechode pre cyklistov (§ 55a); všeobecné povolenie jazdiť po chodníku a priechode pre chodcov zaniklo (§ 52 ods. 2 a § 53 ods. 2)."
     },
     {
       "id": "pdf-01-460",
@@ -41189,7 +41195,8 @@
       "ready_for_quiz": true,
       "review_image_inspected": false,
       "cluster": 9,
-      "similar_ids": []
+      "similar_ids": [],
+      "law_change_note": "Všeobecné povolenie jazdiť na samovyvažovacom vozidle po chodníku zaniklo (§ 52 ods. 2 a § 55a)."
     },
     {
       "id": "pdf-01-470",
@@ -48266,7 +48273,8 @@
       "ready_for_quiz": true,
       "review_image_inspected": false,
       "cluster": 2,
-      "similar_ids": []
+      "similar_ids": [],
+      "law_change_note": "V pešej zóne je po novom najvyššia dovolená rýchlosť 10 km/h. V obytnej a školskej zóne zostáva 20 km/h (§ 59 ods. 3)."
     },
     {
       "id": "pdf-02-059",
@@ -150817,6 +150825,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
+      "law_change_note": "Samovyvažovacie vozidlo a kolobežka s pomocným motorčekom sú po novom „malé elektrické vozidlá“ a bicykel s pomocným motorčekom má vlastnú definíciu (§ 2 ods. 2). Medzi nemotorové vozidlá podľa novej definície nepatria.",
       "expanded_matches": [
         "pdf-01-015"
       ]
@@ -156410,6 +156419,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
+      "law_change_note": "Zákaz na križovatke s riadenou premávkou sa už vzťahuje len na cúvanie (§ 22 ods. 5). Zákaz otáčania sa z tohto ustanovenia vypustil.",
       "expanded_matches": [
         "pdf-01-188"
       ]
@@ -162184,6 +162194,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
+      "law_change_note": "Zákaz jazdy v nedeľu a v posledný deň pracovného pokoja platí po novom od 06.00 do 22.00 hodín, nie od 00.00 (§ 39 ods. 1).",
       "expanded_matches": [
         "pdf-01-363"
       ]
@@ -162220,6 +162231,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
+      "law_change_note": "Zákaz jazdy v nedeľu a v posledný deň pracovného pokoja platí po novom od 06.00 do 22.00 hodín, nie od 00.00 (§ 39 ods. 1).",
       "expanded_matches": [
         "pdf-01-364"
       ]
@@ -164877,6 +164889,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
+      "law_change_note": "Výnimka pre samovyvažovacie vozidlá zanikla. Priechod pre chodcov smie okrem chodcov používať len automatizované doručovacie vozidlo (§ 53 ods. 2 a § 55b ods. 2).",
       "expanded_matches": [
         "pdf-01-446"
       ]
@@ -165286,6 +165299,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
+      "law_change_note": "Samovyvažovacie vozidlo je po novom malé elektrické vozidlo. Jazdí prednostne po cyklistickom pruhu, cestičke alebo priechode pre cyklistov (§ 55a); všeobecné povolenie jazdiť po chodníku a priechode pre chodcov zaniklo (§ 52 ods. 2 a § 53 ods. 2).",
       "expanded_matches": [
         "pdf-01-459"
       ]
@@ -165376,6 +165390,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
+      "law_change_note": "Všeobecné povolenie jazdiť na samovyvažovacom vozidle po chodníku zaniklo (§ 52 ods. 2 a § 55a).",
       "expanded_matches": [
         "pdf-01-462"
       ]
@@ -169321,6 +169336,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
+      "law_change_note": "V pešej zóne je po novom najvyššia dovolená rýchlosť 10 km/h. V obytnej a školskej zóne zostáva 20 km/h (§ 59 ods. 3).",
       "expanded_matches": [
         "pdf-02-058"
       ]
