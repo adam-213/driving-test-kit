@@ -1,0 +1,378 @@
+{
+  "scope": "First 40 topic-4 records in inputs/part3.jsonl; exact images inspected, compared with immutable key and reviews/part3.jsonl. No part3 edits made.",
+  "checked_count": 40,
+  "issue_count": 13,
+  "records": [
+    {
+      "id": "1813",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/01.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1814",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/01.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "incorrect_rationale",
+          "option": "1. vaše vozidlo, 2. modré, 3. červené.",
+          "detail": "The blue van approaches from the right, not head-on as the rationale states.",
+          "suggestion": "Your left-turning vehicle must yield to the blue vehicle approaching from the right."
+        }
+      ]
+    },
+    {
+      "id": "1815",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/02.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "unsupported_rationale",
+          "option": "modré súčasne so zeleným vozidlom.",
+          "detail": "The reason merely says the own car goes last; that does not establish why blue and green cannot be last together. Green approaches from blue’s right.",
+          "suggestion": "The blue vehicle yields to green approaching from its right, so these two do not have the same priority turn."
+        }
+      ]
+    },
+    {
+      "id": "1816",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/02.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1817",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/03.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1818",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/03.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "incorrect_rationale",
+          "option": "1. vaše vozidlo, 2. zelené, 3. červené.",
+          "detail": "Green is approaching from the right, not from the opposite approach.",
+          "suggestion": "The own vehicle gives way to the green vehicle approaching from the right."
+        }
+      ]
+    },
+    {
+      "id": "1819",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/04.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1820",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/04.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1821",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/05.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "ambiguous_rationale",
+          "option": "1. zelené, 2. modré súčasne s červeným, 3. vaše vozidlo.",
+          "detail": "Calling the blue/red pair conflicting can suggest that their paths conflict with each other, although the key says the pair can proceed together.",
+          "suggestion": "Your vehicle precedes green; blue and red may proceed together after green."
+        }
+      ]
+    },
+    {
+      "id": "1822",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/05.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1823",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/06.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "source_ambiguity",
+          "option": "1. vaše vozidlo, 2. zelené, 3. modré. | 1. modré, 2. zelené, 3. vaše vozidlo. | 1. zelené, 2. vaše vozidlo, 3. modré. | 1. zelené, 2. modré, 3. vaše vozidlo.",
+          "detail": "All three right-turn paths are compatible; sequential departures are also possible if drivers wait voluntarily. The existing needs_review status is warranted.",
+          "suggestion": "Exclude this item from single-answer practice unless the stem can ask for movements that may proceed simultaneously; if the stem is immutable, preserve needs_review rather than asserting waiting is illegal."
+        }
+      ]
+    },
+    {
+      "id": "1824",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/11.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1825",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/11.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1826",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/12.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1827",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/13.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "source_ambiguity",
+          "option": "1. zelené, 2. červené, 3. vaše vozidlo.",
+          "detail": "The red and green straight paths are compatible, so either can voluntarily wait and the proposed sequential order remains lawful. Existing needs_review status is warranted.",
+          "suggestion": "Exclude or retain needs_review with an explicit earliest-compatible-movement interpretation; do not mark this option false merely because simultaneous travel is possible."
+        }
+      ]
+    },
+    {
+      "id": "1828",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/13.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1829",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/14.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "weak_rationale",
+          "option": "all four",
+          "detail": "Reasons restate that green is last without identifying any depicted priority relationship.",
+          "suggestion": "Explain that green is on the minor approach and must yield to priority-road vehicles; the redrawn route and yellow vehicle’s right-of-way resolve the remaining order."
+        }
+      ]
+    },
+    {
+      "id": "1830",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/14.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "awkward_option",
+          "option": "štvrté súčasne so zeleným vozidlom.",
+          "detail": "Calling both vehicles fourth is awkward because the scene has four vehicles and a tied rank is not defined.",
+          "suggestion": "Replace with “posledné až po zelenom vozidle.” The own car is actually in the first group with blue."
+        }
+      ]
+    },
+    {
+      "id": "1831",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/15.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1832",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/15.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1833",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/16.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "weak_rationale",
+          "option": "all four",
+          "detail": "Repeated reasons only state the keyed order, without showing how the priority sign or right-hand relationship rules out each candidate.",
+          "suggestion": "Explain that the own vehicle is on the priority road, and red from the right minor approach yields to the blue vehicle approaching on red’s right."
+        }
+      ]
+    },
+    {
+      "id": "1834",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/16.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1835",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/17.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1836",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/17.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1837",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/18.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "weak_rationale",
+          "option": "all four",
+          "detail": "Each rationale merely restates the first two positions without explaining why the tram and green have those positions.",
+          "suggestion": "Refer to the depicted turning tram’s precedence and to the green vehicle following it; distinguish whether each distractor incorrectly puts the tram, blue, yellow or the own vehicle second."
+        }
+      ]
+    },
+    {
+      "id": "1838",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/18.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1839",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/19.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "source_ambiguity",
+          "option": "1. zelené, 2. vaše vozidlo, 3. električky súčasne.",
+          "detail": "Own and green travel on compatible paths, so a sequential green-then-own order with trams afterwards can also occur if own voluntarily waits. Existing needs_review is warranted.",
+          "suggestion": "Exclude this item unless the question can explicitly ask for the earliest mutually compatible movements; otherwise retain needs_review."
+        }
+      ]
+    },
+    {
+      "id": "1840",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/19.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1841",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/20.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1842",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/20.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1843",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/21.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1844",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/21.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1846",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/22.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1847",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/23.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "weak_rationale",
+          "option": "all four",
+          "detail": "All four reasons repeat the complete key without identifying which priority or path conflict makes the particular proposed first or second movement wrong.",
+          "suggestion": "For each option identify the violated dependency: red precedes the own/blue compatible pair, and green is held until that pair has cleared."
+        }
+      ]
+    },
+    {
+      "id": "1848",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/23.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1849",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/24.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1850",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/24.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1851",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/25.png",
+      "image_inspected": true,
+      "status": "issues_found",
+      "issues": [
+        {
+          "type": "weak_rationale",
+          "option": "all four",
+          "detail": "The repeated explanation only repeats that blue is first and does not explain why the curved priority-road arrangement controls the alternatives.",
+          "suggestion": "Refer to the priority-road diagram and blue approaching green from its right along the priority road; green follows blue and red enters from the minor road afterwards."
+        }
+      ]
+    },
+    {
+      "id": "1852",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/25.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    },
+    {
+      "id": "1853",
+      "image_path": "/workspace/scratch/8b851d557031/output/driving-test-kit/official_images/obr3/ds/26.png",
+      "image_inspected": true,
+      "status": "no_issue_found",
+      "issues": []
+    }
+  ]
+}

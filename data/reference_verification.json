@@ -1,0 +1,4554 @@
+{
+  "pdf_sha256": "4d139b112c24136d0c802327f433f92045c70aa60b890c0f84a432a0bbf5d0c9",
+  "official_snapshot_sha256": "59181fcb6f5a2cef722764f422d22c09924108b858f42c5472946f1d752077d3",
+  "review_date": "2026-11-06",
+  "policy": "Text is only a candidate filter. Image references require image comparison or visual review. One canonical PDF row is selected for identical illustrated duplicates. Unconfirmed cases have no reference.",
+  "image_questions": {
+    "1727": {
+      "pdf_matches": [
+        "03-102"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-102",
+          7.37,
+          0.008
+        ],
+        [
+          "03-103",
+          13.169,
+          0.018
+        ]
+      ],
+      "official_image_sha256": "0a9959983da35fa8935bfc01b55cc4666e6cc0af7bb8ddddf1f175beaeae9c8f"
+    },
+    "1711": {
+      "pdf_matches": [
+        "03-087"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-087",
+          13.344,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "96f5b5f02f0aa358533c5fbb37a27b60292b06f560e6be8a3ecdf084f46970b3"
+    },
+    "1694": {
+      "pdf_matches": [
+        "03-071"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-071",
+          3.959,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "a896a13b50e9a65117d0cacc666092f407a33c1757961f3d4e0d43077f8e2173"
+    },
+    "1714": {
+      "pdf_matches": [
+        "03-090"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-090",
+          17.553,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "c6441afe3861a1dbdc8c1dffcca5c98a9c7d6cf77b994730d998bff861ecbed4"
+    },
+    "1728": {
+      "pdf_matches": [
+        "03-104"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-104",
+          15.223,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "a902e58908c0fbd8e22efce40af78737020fa8533dc40ccedb4b5a8fadb711e5"
+    },
+    "1743": {
+      "pdf_matches": [
+        "03-119"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-119",
+          21.657,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "0fe0f465cac1c582b359589b3af896c5f2a77b2d34ded32633bdabb79a7458c4"
+    },
+    "1658": {
+      "pdf_matches": [
+        "03-035"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-035",
+          13.049,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "8f87d4bbe19191434fbec75d1f2b0eabeffc692c896374ce807031b45e78839a"
+    },
+    "1739": {
+      "pdf_matches": [
+        "03-115"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-115",
+          11.365,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "a3716fdcb097cdc6d09066d403dc270050233258fb0ee5cdbd72fe86b39b699a"
+    },
+    "1864": {
+      "pdf_matches": [
+        "04-052"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-052",
+          1.518,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "db51493e735f717734d116f94f3facf5afd679a55963ae964b4d6270c55be564"
+    },
+    "1830": {
+      "pdf_matches": [
+        "04-018"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-018",
+          3.663,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "4643573d0dae1c4f2e7a647ed2d6582ed734d819b6023523eb8486d09942e03e"
+    },
+    "1813": {
+      "pdf_matches": [
+        "04-001"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-001",
+          1.708,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "88e481908f772b8efc06c4f422bdb09416d30114d031d0920be6d087605d7a97"
+    },
+    "1815": {
+      "pdf_matches": [
+        "04-003"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-003",
+          1.254,
+          0.0
+        ],
+        [
+          "04-020",
+          16.267,
+          0.009
+        ],
+        [
+          "04-016",
+          16.442,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "23a492d86600aac56c6e3200d4fb2e01b98278a3a53052cf7c035b6ddcebffc1"
+    },
+    "1930": {
+      "pdf_matches": [
+        "06-001"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-001",
+          1.963,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "a975a9228247833addf41db64ffb4989d05d2e63dcf55fe2c5df86f5ce81bcd0"
+    },
+    "1967": {
+      "pdf_matches": [
+        "06-038"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-038",
+          2.117,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "18f35c473fd5184d5d7821a8b9d82ba8ec383e46f381a288616711c2957c37f7"
+    },
+    "1648": {
+      "pdf_matches": [
+        "03-025"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-025",
+          9.02,
+          0.012
+        ]
+      ],
+      "official_image_sha256": "42a16aaf6a76ee0e4e55c2312578608240254a255c4dfe4b5778f396c1148fc4"
+    },
+    "1733": {
+      "pdf_matches": [
+        "03-109"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-109",
+          10.609,
+          0.013
+        ]
+      ],
+      "official_image_sha256": "b6a6aaa3fdb1ce4496db4ceedda06d3799257f17a1f761c6f3b609e6b9f11861"
+    },
+    "1690": {
+      "pdf_matches": [
+        "03-067"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-067",
+          10.732,
+          0.025
+        ]
+      ],
+      "official_image_sha256": "36091e168836f84590f08eacb73e668c7d8b0a433b185e5cc49d5c5013ff061c"
+    },
+    "1668": {
+      "pdf_matches": [
+        "03-045"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-045",
+          9.026,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "805ff919aa5e1edf6db305af3ee2095da21b4ea2e99b8922e939f8d67366c85c"
+    },
+    "1659": {
+      "pdf_matches": [
+        "03-036"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-036",
+          7.182,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "f4d338404622a59dcf7792f79d0c0f9b2ab41e8827d48993ee11c56adf0bae44"
+    },
+    "1809": {
+      "pdf_matches": [
+        "03-185"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-185",
+          15.271,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "5943f40ff81c6a4862e8e8159ef36a75e41e42ead497957b65a9591c6ece9c37"
+    },
+    "1783": {
+      "pdf_matches": [
+        "03-159"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-159",
+          14.298,
+          0.014
+        ]
+      ],
+      "official_image_sha256": "795b0423300d433a5b5c8822812887529eb2e7be96d307c87355d2ce66f8b133"
+    },
+    "1842": {
+      "pdf_matches": [
+        "04-030"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-030",
+          2.914,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "898f381eba32888645691c5ac36c883d643c9abe3d699f4154a2dbabec742967"
+    },
+    "1874": {
+      "pdf_matches": [
+        "04-041"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-041",
+          1.161,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "ceaa55c1bfef1fcb964861996d2e969db94398514a80037bd54cc00045894d14"
+    },
+    "1865": {
+      "pdf_matches": [
+        "04-053"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-053",
+          1.533,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "db51493e735f717734d116f94f3facf5afd679a55963ae964b4d6270c55be564"
+    },
+    "1873": {
+      "pdf_matches": [
+        "04-040"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-040",
+          2.073,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "f350cd257e864ada4e480ef5224e3947921b76014808b2db3b231e394ab12eff"
+    },
+    "1384": {
+      "pdf_matches": [
+        "01-385"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-385",
+          6.563,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "1a6d86a072eec8540e865c1d14c9a62c988beefac6b403f9a205df61fa4e08c3"
+    },
+    "1779": {
+      "pdf_matches": [
+        "03-155"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-155",
+          12.52,
+          0.015
+        ]
+      ],
+      "official_image_sha256": "8a6504effba31f68d7f84832fe9285c4b77f0c5cfea4608d1e65ff0f2887ce5a"
+    },
+    "1689": {
+      "pdf_matches": [
+        "03-066"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-066",
+          9.161,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "f41500e1b097f37f1864f07648003e2e654dc2e3c52492587f95b96f9b28c380"
+    },
+    "1810": {
+      "pdf_matches": [
+        "03-186"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-186",
+          13.747,
+          0.019
+        ]
+      ],
+      "official_image_sha256": "43e53ef6cd05d568d8771a3787d5f45c36233f24fd7dd904ddc6b7f5c870ec30"
+    },
+    "1788": {
+      "pdf_matches": [
+        "03-164"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-164",
+          16.913,
+          0.024
+        ]
+      ],
+      "official_image_sha256": "9876f7cac0bf4078ab0662ab9daa384bb12b23dab41ed3da3a51fbce9396f740"
+    },
+    "1754": {
+      "pdf_matches": [
+        "03-130"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-130",
+          2.658,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "e3083d9a014c78e0be6ec0faee928b249ec81f19509b4415fc6f72c483ee9c11"
+    },
+    "1735": {
+      "pdf_matches": [
+        "03-111"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-111",
+          11.429,
+          0.013
+        ]
+      ],
+      "official_image_sha256": "14a4d4bdfaf4841b10d5238e6c3ec1954e3db6720a94f4140b523189f86c117e"
+    },
+    "1812": {
+      "pdf_matches": [
+        "03-188"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-188",
+          15.801,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "7f7407cda863bbb0aabe23a7ad6913244f544a95893629389e734dc721fd3135"
+    },
+    "1699": {
+      "pdf_matches": [
+        "03-075"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-075",
+          12.63,
+          0.028
+        ]
+      ],
+      "official_image_sha256": "aa1727946a606fa8650f9f41f74b8343ed71fe7b8a5f95f0a8b162f4a0b12890"
+    },
+    "1875": {
+      "pdf_matches": [
+        "04-059"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-059",
+          1.161,
+          0.002
+        ],
+        [
+          "04-021",
+          38.173,
+          0.019
+        ],
+        [
+          "04-054",
+          50.535,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "ceaa55c1bfef1fcb964861996d2e969db94398514a80037bd54cc00045894d14"
+    },
+    "1889": {
+      "pdf_matches": [
+        "04-068"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-068",
+          1.945,
+          0.006
+        ],
+        [
+          "04-061",
+          49.427,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "9d4634b0a93149c863799fcea7763547064811f675dd6aecb71af2fce51fe52c"
+    },
+    "1893": {
+      "pdf_matches": [
+        "04-072"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-072",
+          1.617,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "82b298036384f84c6ebcfb71acc2a99e109321eddad0d09f3857d225dc275472"
+    },
+    "1887": {
+      "pdf_matches": [
+        "04-066"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-066",
+          2.255,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "3dd1632893e9026ba05c778e670c739ceda340f1189feec1af7bfec5e7a873a0"
+    },
+    "1948": {
+      "pdf_matches": [
+        "06-019"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-019",
+          1.445,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "a0e3594d5d5a22502159ee15f10e2271ea0ae25b044d61ee48947bd03fd7c9e1"
+    },
+    "1508": {
+      "pdf_matches": [
+        "01-509"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "01-509",
+          2.367,
+          0.019
+        ]
+      ],
+      "official_image_sha256": "f472ba7d9865792ccf1b7dad489e6b0ada1c992cbc644012d97718c086eaa5a1"
+    },
+    "1740": {
+      "pdf_matches": [
+        "03-116"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-116",
+          18.399,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "f13288ce3672b6cd501c0a2fe09f9344146888863dba6b36ecba9c47fdb2e7ad"
+    },
+    "1784": {
+      "pdf_matches": [
+        "03-160"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-160",
+          50.429,
+          0.131
+        ]
+      ],
+      "official_image_sha256": "774609263d889b6bd4dd9a4317fbdcb7cc17b16215cc9b6ba5bc22833abec9d9"
+    },
+    "1746": {
+      "pdf_matches": [
+        "03-122"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-122",
+          10.071,
+          0.02
+        ]
+      ],
+      "official_image_sha256": "ec08c7bbe2a4af0226c46c35e5b8168654606c127ca3870e93315f97c36615e0"
+    },
+    "1724": {
+      "pdf_matches": [
+        "03-100"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-100",
+          9.447,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "bde98a16ddc19f9c8bdedcff1be410b49d050b80a26104f742ee18abd558b4af"
+    },
+    "1806": {
+      "pdf_matches": [
+        "03-182"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-182",
+          18.756,
+          0.07
+        ]
+      ],
+      "official_image_sha256": "351f259a80895cd4a286c909fb24ba65d6b8fde75549844fc912af97d9dfa86f"
+    },
+    "1886": {
+      "pdf_matches": [
+        "04-065"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-065",
+          2.255,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "3dd1632893e9026ba05c778e670c739ceda340f1189feec1af7bfec5e7a873a0"
+    },
+    "1863": {
+      "pdf_matches": [
+        "04-051"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "04-051",
+          4.518,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "6e47b190f9dfa85dd67182bd83c1fe6e9952b5c98597d7a47cfae1d8e8dcb8cd"
+    },
+    "1888": {
+      "pdf_matches": [
+        "04-067"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-067",
+          2.174,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "292e96c7417fce51e15e95eb527abad0f63f00bc99111649d687a8da7c3653c1"
+    },
+    "1882": {
+      "pdf_matches": [
+        "04-062"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-062",
+          2.394,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "6aeda1c5fea8084ddd9d1c3827252377ac81950fa9dfc57dcc6479e7dd4d669a"
+    },
+    "1939": {
+      "pdf_matches": [
+        "06-010"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-010",
+          0.592,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "69a022f2000401829f784cd4afe47289d494efaebc3915d673dfcd9d87fd649f"
+    },
+    "1940": {
+      "pdf_matches": [
+        "06-011"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-011",
+          0.564,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "892f339142fdf959234735f635f9b19255bc252add69a4b48a1388e5974e1284"
+    },
+    "1298": {
+      "pdf_matches": [
+        "01-299"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-299",
+          12.453,
+          0.023
+        ]
+      ],
+      "official_image_sha256": "809f4ced7814666247941d27798eb092ef451bfd61990851a0b48324895c1b34"
+    },
+    "1520": {
+      "pdf_matches": [
+        "01-521"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-521",
+          54.752,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "f1eb7d0f8cd002ecab215856de3a97fdab9f83b21a581c37a5faf90c449b46eb"
+    },
+    "1573": {
+      "pdf_matches": [],
+      "method": "unconfirmed_image_correspondence",
+      "comparison_scores": [],
+      "official_image_sha256": "395ca163004f178e97426de00d759b36f7b7a058fd2c705a3dbb8dae2070715d"
+    },
+    "1642": {
+      "pdf_matches": [
+        "03-019"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-019",
+          10.224,
+          0.02
+        ]
+      ],
+      "official_image_sha256": "96480e1ed857d0667532b4d28636d7317f6538f61bf0b7f1bcf1983eb4b9440b"
+    },
+    "1680": {
+      "pdf_matches": [
+        "03-057"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-057",
+          9.406,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "2b95be1c9861582c53478b76ecb4a8efeb2226b3b75e24cb14a873e93e8b52ef"
+    },
+    "1684": {
+      "pdf_matches": [
+        "03-061"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-061",
+          8.68,
+          0.025
+        ]
+      ],
+      "official_image_sha256": "945342385f7ffa111b891db03eb22ec8b9ccfda69f9aff4282d89fe28c4b4b6d"
+    },
+    "1745": {
+      "pdf_matches": [
+        "03-121"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-121",
+          14.343,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "e46a6a096c0064d89d85cc8f9b277c09b9038d8e015b0eb9d9a3ef82e813f7f4"
+    },
+    "1627": {
+      "pdf_matches": [
+        "03-004"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-004",
+          19.202,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "3b690e85dfb3630e2559eb9098578b0486a78aaa7de354d1491e5baaafe7427c"
+    },
+    "1713": {
+      "pdf_matches": [
+        "03-089"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-089",
+          8.598,
+          0.005
+        ]
+      ],
+      "official_image_sha256": "d02523a5dd58271d92bd5e35c016f290a9b295269c9f800999e5835f12897b71"
+    },
+    "1757": {
+      "pdf_matches": [
+        "03-133"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-133",
+          1.437,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "a96a232c94e223d8b6a991f2e5c1354a0f4546172aa98fd71f854f923fe48ecc"
+    },
+    "1814": {
+      "pdf_matches": [
+        "04-002"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-002",
+          1.708,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "88e481908f772b8efc06c4f422bdb09416d30114d031d0920be6d087605d7a97"
+    },
+    "1847": {
+      "pdf_matches": [
+        "04-035"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-035",
+          1.354,
+          0.011
+        ]
+      ],
+      "official_image_sha256": "30aee272d86ad438ab661a5db1c615ddf30ba5e2f2b3ca4ee9e4678f45ccb06d"
+    },
+    "1881": {
+      "pdf_matches": [
+        "04-048"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-048",
+          3.576,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "c53ccfd4d12b97b4b4b1a7604047e8b408812d964648ecfb84ec6e3ad3ef614e"
+    },
+    "1849": {
+      "pdf_matches": [
+        "04-037"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-037",
+          2.334,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "4ff5a4bebbdb714a77c605f6951c6117cfa3b4664894870a58b28d2be54e0e44"
+    },
+    "1931": {
+      "pdf_matches": [
+        "06-002"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-002",
+          0.668,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "56018d7cc0a5a31a5d555e24a6ad539c9c9e8c746337dfc7b47cc39b33059bad"
+    },
+    "1949": {
+      "pdf_matches": [
+        "06-020"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-020",
+          0.802,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "29205d582341fd8625214c0a906aab4a671c88b1ebae22933d674628db52e6cb"
+    },
+    "1584": {
+      "pdf_matches": [
+        "02-036"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "02-036",
+          7.771,
+          0.013
+        ],
+        [
+          "02-035",
+          87.908,
+          0.128
+        ]
+      ],
+      "official_image_sha256": "abfc378e074920c6c8ba382bac117c8c0f3f11de37d2a0401d7f5f1c64b36ab0"
+    },
+    "1782": {
+      "pdf_matches": [
+        "03-158"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-158",
+          17.586,
+          0.023
+        ]
+      ],
+      "official_image_sha256": "5707db0c6c218ba2cdbbdc24a3fd8247d6babefb06b18fc3dc050b4f815973cd"
+    },
+    "1752": {
+      "pdf_matches": [
+        "03-128"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-128",
+          2.839,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "941f498029ede95399a297c73f3db93cfaf23b712ccefea2ea00604153ba89ff"
+    },
+    "1787": {
+      "pdf_matches": [
+        "03-163"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-163",
+          15.767,
+          0.001
+        ]
+      ],
+      "official_image_sha256": "07dc7eb635aa475f22a1073e2c46cfd43f337ddfe95acc37b7b5af7cd455c105"
+    },
+    "1749": {
+      "pdf_matches": [
+        "03-125"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-125",
+          18.655,
+          0.011
+        ]
+      ],
+      "official_image_sha256": "acc43b384fe14f83db463489391ec0bc520eeb3150b7b072d3a3019397122acf"
+    },
+    "1732": {
+      "pdf_matches": [
+        "03-108"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-108",
+          40.486,
+          0.04
+        ]
+      ],
+      "official_image_sha256": "fcc6edd05388a7837946d73590b21531a45c0a05f195f6ae28787e2480aded45"
+    },
+    "1626": {
+      "pdf_matches": [
+        "03-003"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-003",
+          15.228,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "a2dc9b7f60fb0ab79701fd598c93afd796406e1304fdee8a49cbcad6b4901aef"
+    },
+    "1742": {
+      "pdf_matches": [
+        "03-118"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-118",
+          7.818,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "f122774beaef34eea4cc6a8a9f98ad34560f7b2d8b50113d69d7b3b8ac9c505d"
+    },
+    "1681": {
+      "pdf_matches": [
+        "03-058"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-058",
+          14.672,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "3d22c41f571d5517b41cd446447366622d4d41d5dcaeceb503e399f1667e8851"
+    },
+    "1896": {
+      "pdf_matches": [
+        "04-075"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-075",
+          1.674,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "27298c01bfd3221a1b299c3cd82b3be89e567389f047b0c9b80c16b679e92870"
+    },
+    "1837": {
+      "pdf_matches": [
+        "04-025"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-025",
+          2.681,
+          0.001
+        ],
+        [
+          "04-029",
+          17.629,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "f7d2eb3f418679e69bda62a203626fd8b3cd28f7e1c14e503192e5acaa4dff96"
+    },
+    "2347": {
+      "pdf_matches": [
+        "10-040"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "10-040",
+          0.668,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "56018d7cc0a5a31a5d555e24a6ad539c9c9e8c746337dfc7b47cc39b33059bad"
+    },
+    "1590": {
+      "pdf_matches": [],
+      "method": "unconfirmed_image_correspondence",
+      "comparison_scores": [],
+      "official_image_sha256": "abfc378e074920c6c8ba382bac117c8c0f3f11de37d2a0401d7f5f1c64b36ab0"
+    },
+    "1808": {
+      "pdf_matches": [
+        "03-184"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-184",
+          15.541,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "66229ce873c711ecc7f0a4e424ecb29575d941cf29f56ce88ff189faf656f484"
+    },
+    "1655": {
+      "pdf_matches": [
+        "03-032"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-032",
+          8.333,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "06e7fbc5ae9c9e69602919e1443b6ded53390f942adb5c128666ca26335a0d35"
+    },
+    "1707": {
+      "pdf_matches": [
+        "03-083"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-083",
+          15.167,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "c6b6972e3980b247e58b2fea4fc8f293904b4b0f539415781a2f9ddeeb9cd4eb"
+    },
+    "1630": {
+      "pdf_matches": [
+        "03-007"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-007",
+          12.262,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "6c23eb321f999b09b8802e0c5ba6500a49fb5f39f5bc901b345f78fecd9b5fcb"
+    },
+    "1643": {
+      "pdf_matches": [
+        "03-020"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-020",
+          7.616,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "564e0320d848b4c6980fdca012838b519669bfce4dc8af65e968fdef5339aee0"
+    },
+    "1629": {
+      "pdf_matches": [
+        "03-006"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-006",
+          10.671,
+          0.014
+        ]
+      ],
+      "official_image_sha256": "e1dd6ddec472d71ec1bd61b9fe7cc665417c45227256148c9583506ec2ec4668"
+    },
+    "1778": {
+      "pdf_matches": [
+        "03-154"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-154",
+          22.168,
+          0.013
+        ]
+      ],
+      "official_image_sha256": "cfaaae0a171a6c5b32e491d5c27ea7964ff9501225121098822c82a42cd1b0cb"
+    },
+    "1832": {
+      "pdf_matches": [
+        "04-020"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-020",
+          2.06,
+          0.006
+        ],
+        [
+          "04-016",
+          15.448,
+          0.006
+        ],
+        [
+          "04-003",
+          16.417,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "96c25d2d42c751a239fad85d68e67ed42e1e00ec2a0544901d9d35c766189ede"
+    },
+    "1844": {
+      "pdf_matches": [
+        "04-032"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-032",
+          1.25,
+          0.006
+        ],
+        [
+          "04-013",
+          24.338,
+          0.01
+        ],
+        [
+          "04-024",
+          26.746,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "70ac1a9d53ab9caea545cf3b45ecd9cd6a1a6e0b26a6caac58d4be2d316af470"
+    },
+    "1836": {
+      "pdf_matches": [
+        "04-024"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "04-024",
+          4.879,
+          0.0
+        ],
+        [
+          "04-013",
+          25.153,
+          0.006
+        ],
+        [
+          "04-032",
+          25.935,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "64c54bc4eb16c6300dc7bbe48e24adc75c643410ba7ec1b94f61427f5577d4ef"
+    },
+    "1737": {
+      "pdf_matches": [
+        "03-113"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-113",
+          5.492,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "bc9849b54f08fff820645e03cb8ff5728203eab2d1f086bc7ce7824f2ed780e8"
+    },
+    "1705": {
+      "pdf_matches": [
+        "03-081"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-081",
+          14.403,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "93f0513a561ef2174168a9682be36486dc5bd753f95afb36ab832792ca4ea55a"
+    },
+    "1719": {
+      "pdf_matches": [
+        "03-095"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-095",
+          24.632,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "59cce43db7765184b69dae2821bb066c61c3ad42b9600edb6efdd271463c4186"
+    },
+    "1763": {
+      "pdf_matches": [
+        "03-139"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-139",
+          15.346,
+          0.001
+        ]
+      ],
+      "official_image_sha256": "79892461069383b2ff84514d88e7ae027d11a4d3e9905f10f0c7d2a18e5fe324"
+    },
+    "1800": {
+      "pdf_matches": [
+        "03-176"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-176",
+          16.351,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "b7331deb362dbfbcb0ca8d8a89d775a70bfd8208526750b195620f21b7b49ac9"
+    },
+    "1709": {
+      "pdf_matches": [
+        "03-085"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-085",
+          12.109,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "4f18c437a15088c2738ed52e0379f49b54f1942e985248ce44e0d0d628dd578a"
+    },
+    "1646": {
+      "pdf_matches": [
+        "03-023"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-023",
+          29.781,
+          0.095
+        ]
+      ],
+      "official_image_sha256": "0ac50eab6260c60a919c5d34285da253e8b477cbefa089d01ee014387f462d7e"
+    },
+    "1862": {
+      "pdf_matches": [
+        "04-050"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "04-050",
+          2.407,
+          0.002
+        ],
+        [
+          "04-005",
+          44.606,
+          0.013
+        ],
+        [
+          "04-069",
+          53.659,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "6aeda1c5fea8084ddd9d1c3827252377ac81950fa9dfc57dcc6479e7dd4d669a"
+    },
+    "1898": {
+      "pdf_matches": [
+        "04-077"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "04-077",
+          4.384,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "6e47b190f9dfa85dd67182bd83c1fe6e9952b5c98597d7a47cfae1d8e8dcb8cd"
+    },
+    "1895": {
+      "pdf_matches": [
+        "04-074"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-074",
+          1.665,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "27298c01bfd3221a1b299c3cd82b3be89e567389f047b0c9b80c16b679e92870"
+    },
+    "1287": {
+      "pdf_matches": [
+        "01-288"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-288",
+          12.628,
+          0.016
+        ]
+      ],
+      "official_image_sha256": "24686220682f4abd21a1cd85d9b56ebe948a814248101b4adea0da5368206c7a"
+    },
+    "1682": {
+      "pdf_matches": [
+        "03-059"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-059",
+          10.478,
+          0.017
+        ]
+      ],
+      "official_image_sha256": "5c0ee0df12620a6740b1df8a96aab97425fa541268f345c9deb48d4e627b2372"
+    },
+    "1695": {
+      "pdf_matches": [
+        "03-072"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-072",
+          8.58,
+          0.013
+        ]
+      ],
+      "official_image_sha256": "0b7302b7c47bd4d44bfa01ece7a4393aa27439b1b2164fdf62bad16f0fdb763d"
+    },
+    "1715": {
+      "pdf_matches": [
+        "03-091"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-091",
+          15.184,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "89cdeaf15a3fa122d45681604c54fd5589e0321d5c76dc2f4c05e9b796b0c7ad"
+    },
+    "1780": {
+      "pdf_matches": [
+        "03-156"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-156",
+          14.931,
+          0.033
+        ]
+      ],
+      "official_image_sha256": "d537d1974bd669d6e4a9010e8aa3b051d1facd864bdf5cb56f93db6477182b8e"
+    },
+    "1677": {
+      "pdf_matches": [
+        "03-054"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-054",
+          12.876,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "fb0d50b602081698a51ca797882101d938e9c52c343c11b9b90311ea266813d3"
+    },
+    "1725": {
+      "pdf_matches": [
+        "03-101"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-101",
+          16.908,
+          0.036
+        ]
+      ],
+      "official_image_sha256": "d3a5f335a6ab25fadfeb23898b2b578669ef4140bf3a807099eddbf49c343562"
+    },
+    "1734": {
+      "pdf_matches": [
+        "03-110"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-110",
+          12.651,
+          0.013
+        ]
+      ],
+      "official_image_sha256": "5d55c494b7370fdb2cc9e1516e71535db85b8bee9f911b0c3dbd321bda720374"
+    },
+    "1824": {
+      "pdf_matches": [
+        "04-012"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-012",
+          3.044,
+          0.005
+        ]
+      ],
+      "official_image_sha256": "1951373e8651623296ab12e084d4739857fd75893fadbcf5b8042dcdb1d85fdd"
+    },
+    "1858": {
+      "pdf_matches": [
+        "04-046"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-046",
+          0.974,
+          0.006
+        ],
+        [
+          "04-044",
+          30.597,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "3417ee1f87a768a95ab4f64929b07636b58b1ca0544eb97c7f7a1c5b502e2c60"
+    },
+    "1872": {
+      "pdf_matches": [
+        "04-039"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-039",
+          2.073,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "f350cd257e864ada4e480ef5224e3947921b76014808b2db3b231e394ab12eff"
+    },
+    "1650": {
+      "pdf_matches": [
+        "03-027"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-027",
+          10.22,
+          0.005
+        ]
+      ],
+      "official_image_sha256": "abfc378e074920c6c8ba382bac117c8c0f3f11de37d2a0401d7f5f1c64b36ab0"
+    },
+    "1759": {
+      "pdf_matches": [
+        "03-135"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-135",
+          1.785,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "28c2d7d9badf4186cec40281cf9165f0e3733a98606d9fc06f424c19b32dc76d"
+    },
+    "1697": {
+      "pdf_matches": [
+        "03-074"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-074",
+          13.529,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "7871cd4988cd52f506de620515296d413ed58eb58864eaf833796eb359de0c52"
+    },
+    "1821": {
+      "pdf_matches": [
+        "04-009"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-009",
+          1.546,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "c350cf86574a3b910d1cb002c095abbc55a7772c94f4addf5a8c0a952b9b066e"
+    },
+    "1890": {
+      "pdf_matches": [
+        "04-069"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-069",
+          1.945,
+          0.006
+        ],
+        [
+          "04-005",
+          39.407,
+          0.017
+        ],
+        [
+          "04-050",
+          53.739,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "9d4634b0a93149c863799fcea7763547064811f675dd6aecb71af2fce51fe52c"
+    },
+    "1840": {
+      "pdf_matches": [
+        "04-028"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "04-028",
+          5.27,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "d57ab2f3e46aa2d6cde21d1bf31ce96a2491b3d3a117f15fa36deb0f290e1ac8"
+    },
+    "1857": {
+      "pdf_matches": [
+        "04-045"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-045",
+          0.974,
+          0.006
+        ],
+        [
+          "04-017",
+          42.944,
+          0.021
+        ],
+        [
+          "04-036",
+          43.083,
+          0.021
+        ]
+      ],
+      "official_image_sha256": "3417ee1f87a768a95ab4f64929b07636b58b1ca0544eb97c7f7a1c5b502e2c60"
+    },
+    "1966": {
+      "pdf_matches": [
+        "06-037"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-037",
+          1.197,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "d827d0806d626ff76153a976c1b3c03a6b5130f25d4df1cbfd0018c92ae3a25d"
+    },
+    "1678": {
+      "pdf_matches": [
+        "03-055"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-055",
+          10.595,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "c08154048b93d4d28ce1b8d433e71037fc2e8dacfd9bd535d5322820856bd579"
+    },
+    "1640": {
+      "pdf_matches": [
+        "03-017"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-017",
+          9.116,
+          0.02
+        ]
+      ],
+      "official_image_sha256": "53d69a8b6bdc4896887fa5a53d0058568c8b03d817a3690a297c1092ae62cadb"
+    },
+    "1624": {
+      "pdf_matches": [
+        "03-001"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-001",
+          9.601,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "285b23b81141056d24d8e5c17e37546082b46a6234f85f68ea7eb293bea8ccca"
+    },
+    "1747": {
+      "pdf_matches": [
+        "03-123"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-123",
+          16.903,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "ac36ccf5e41452f27c75847e743c1d0c9f1bceaab3533389a94c5a5e48a69d7e"
+    },
+    "1796": {
+      "pdf_matches": [
+        "03-172"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-172",
+          82.156,
+          0.585
+        ]
+      ],
+      "official_image_sha256": "d622780d085ef2ef06b66a04313ed83cb3e45ffe7704a9e62b88707bb2cf197e"
+    },
+    "1641": {
+      "pdf_matches": [
+        "03-018"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-018",
+          8.366,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "fc0dea11f70c3dac2798d106d619bd986123bc74f09b61575252e6add1067f79"
+    },
+    "1827": {
+      "pdf_matches": [
+        "04-015"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-015",
+          1.479,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "059bf8c45e4da4fb661217dc4bdf2065a657378eae204de9f6b1067dab371779"
+    },
+    "1878": {
+      "pdf_matches": [
+        "04-046"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-046",
+          0.974,
+          0.006
+        ],
+        [
+          "04-044",
+          30.597,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "3417ee1f87a768a95ab4f64929b07636b58b1ca0544eb97c7f7a1c5b502e2c60"
+    },
+    "1850": {
+      "pdf_matches": [
+        "04-038"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-038",
+          2.17,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "4ff5a4bebbdb714a77c605f6951c6117cfa3b4664894870a58b28d2be54e0e44"
+    },
+    "1686": {
+      "pdf_matches": [
+        "03-063"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-063",
+          12.04,
+          0.025
+        ]
+      ],
+      "official_image_sha256": "809f4ced7814666247941d27798eb092ef451bfd61990851a0b48324895c1b34"
+    },
+    "1683": {
+      "pdf_matches": [
+        "03-060"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-060",
+          8.645,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "54a333fe489738990e40a8344130e7bff37a3a6c5c9640165808d43c85f66d03"
+    },
+    "1688": {
+      "pdf_matches": [
+        "03-065"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-065",
+          10.08,
+          0.017
+        ]
+      ],
+      "official_image_sha256": "28d1a91c51904668a8b5a2c87c065fbcbbc044af7f5e44d9cf8f90c42cc0df91"
+    },
+    "1736": {
+      "pdf_matches": [
+        "03-112"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-112",
+          14.541,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "604b12ac5dcd28d0471b9b73733c8b8e7cac2ad34bf079a685003e216a0600b3"
+    },
+    "1685": {
+      "pdf_matches": [
+        "03-062"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-062",
+          8.583,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "0b13a0d3cbf8cc91587a0598e5b4b1b827d477a4c44acb3aae7c5c3ab796c4bb"
+    },
+    "1651": {
+      "pdf_matches": [
+        "03-028"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-028",
+          8.762,
+          0.014
+        ]
+      ],
+      "official_image_sha256": "abfc378e074920c6c8ba382bac117c8c0f3f11de37d2a0401d7f5f1c64b36ab0"
+    },
+    "1631": {
+      "pdf_matches": [
+        "03-008"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-008",
+          12.887,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "7e3f4bff3e8c677d1e0874fe633bbbb328398a64edb3f2d3f70bd6726ac3d9c7"
+    },
+    "1867": {
+      "pdf_matches": [
+        "04-055"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-055",
+          2.601,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "f1c7f4426900b465f0f83be1e8181b0a825535bd5b5fe79b8abaab7983ca0445"
+    },
+    "1835": {
+      "pdf_matches": [
+        "04-023"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-023",
+          3.334,
+          0.007
+        ],
+        [
+          "04-006",
+          22.74,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "64c54bc4eb16c6300dc7bbe48e24adc75c643410ba7ec1b94f61427f5577d4ef"
+    },
+    "1816": {
+      "pdf_matches": [
+        "04-004"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-004",
+          1.254,
+          0.0
+        ],
+        [
+          "04-007",
+          14.24,
+          0.013
+        ],
+        [
+          "04-019",
+          16.267,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "23a492d86600aac56c6e3200d4fb2e01b98278a3a53052cf7c035b6ddcebffc1"
+    },
+    "1297": {
+      "pdf_matches": [
+        "01-298"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-298",
+          12.389,
+          0.031
+        ]
+      ],
+      "official_image_sha256": "809f4ced7814666247941d27798eb092ef451bfd61990851a0b48324895c1b34"
+    },
+    "1653": {
+      "pdf_matches": [
+        "03-030"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-030",
+          8.764,
+          0.02
+        ]
+      ],
+      "official_image_sha256": "5241012d8e56d67e3b13b2f47113ad7929d969a02ad3bb108458db9893227c8c"
+    },
+    "1722": {
+      "pdf_matches": [
+        "03-098"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-098",
+          9.137,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "078e61b0249a69d2ed9e3a40a89377851fef6a39ba6ee1ed90f7e54ed49beb64"
+    },
+    "1852": {
+      "pdf_matches": [
+        "04-040"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-040",
+          2.073,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "f350cd257e864ada4e480ef5224e3947921b76014808b2db3b231e394ab12eff"
+    },
+    "1839": {
+      "pdf_matches": [
+        "04-027"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "04-027",
+          5.12,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "d57ab2f3e46aa2d6cde21d1bf31ce96a2491b3d3a117f15fa36deb0f290e1ac8"
+    },
+    "1628": {
+      "pdf_matches": [
+        "03-005"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-005",
+          13.306,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "c819a83c1451479fe4106a51092d22059c03380ae5b4646a18bac92ded517d91"
+    },
+    "1718": {
+      "pdf_matches": [
+        "03-094"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-094",
+          16.431,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "abe413f99d6e7b54a387fcb2cf28e2ca14ee53ab14a9fe89f2f1667a2d6a8b77"
+    },
+    "1723": {
+      "pdf_matches": [
+        "03-099"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-099",
+          11.031,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "fe23cb5042c36c3f285e1e4e589a261442c55af3270dd8b92feb38b77d0b8725"
+    },
+    "1701": {
+      "pdf_matches": [
+        "03-077"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-077",
+          18.749,
+          0.017
+        ]
+      ],
+      "official_image_sha256": "e731900a496f9cb67b771e4dafe02352ce8824c4f3a87e3e74d1befbf20a0ca0"
+    },
+    "1765": {
+      "pdf_matches": [
+        "03-141"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-141",
+          6.601,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "c101b1820b5ac3d808c46376fc871b5a3a1b7c1426abf8ca007b87ba92a13f65"
+    },
+    "1856": {
+      "pdf_matches": [
+        "04-044"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-044",
+          2.839,
+          0.007
+        ],
+        [
+          "04-046",
+          30.215,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "5921efc8b067b155d2d966513271ae0c3c45ed0b7007c2b187b0cfe7ea3ed685"
+    },
+    "1829": {
+      "pdf_matches": [
+        "04-017"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-017",
+          3.593,
+          0.007
+        ],
+        [
+          "04-036",
+          13.86,
+          0.007
+        ],
+        [
+          "04-045",
+          43.204,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "4643573d0dae1c4f2e7a647ed2d6582ed734d819b6023523eb8486d09942e03e"
+    },
+    "1859": {
+      "pdf_matches": [
+        "04-047"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-047",
+          3.572,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "c53ccfd4d12b97b4b4b1a7604047e8b408812d964648ecfb84ec6e3ad3ef614e"
+    },
+    "1512": {
+      "pdf_matches": [
+        "01-513"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "01-513",
+          0.826,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "fc94800f3fded2491406fd056348f462e63617058799654f374f6964d67950dd"
+    },
+    "1656": {
+      "pdf_matches": [
+        "03-033"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-033",
+          16.759,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "604f383c70af434b7cf6075fd48e1562a45aa1af77ecffeb361353215640565e"
+    },
+    "1807": {
+      "pdf_matches": [
+        "03-183"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-183",
+          17.227,
+          0.02
+        ]
+      ],
+      "official_image_sha256": "81a0b42fd8e64cea595773eb78dac17af172b96b0eef6b348f770265fed39e3c"
+    },
+    "1755": {
+      "pdf_matches": [
+        "03-131"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-131",
+          2.533,
+          0.001
+        ]
+      ],
+      "official_image_sha256": "2c06d2ec58a1b05e0d5945a6af74f92a35b968865654754556006c75fffe12de"
+    },
+    "1879": {
+      "pdf_matches": [
+        "04-061"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-061",
+          0.974,
+          0.006
+        ],
+        [
+          "04-068",
+          49.076,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "3417ee1f87a768a95ab4f64929b07636b58b1ca0544eb97c7f7a1c5b502e2c60"
+    },
+    "1848": {
+      "pdf_matches": [
+        "04-036"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-036",
+          1.354,
+          0.011
+        ],
+        [
+          "04-017",
+          15.048,
+          0.011
+        ],
+        [
+          "04-045",
+          43.228,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "30aee272d86ad438ab661a5db1c615ddf30ba5e2f2b3ca4ee9e4678f45ccb06d"
+    },
+    "1501": {
+      "pdf_matches": [
+        "01-502"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "01-502",
+          2.33,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "788c8d59234b0bf4881ee2a404f0346b18da0fd426697b0ea09904887f0ed5fd"
+    },
+    "1797": {
+      "pdf_matches": [
+        "03-173"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-173",
+          42.024,
+          0.245
+        ]
+      ],
+      "official_image_sha256": "1c6f3af08ffb6030175af9b475ab1a5375426f074a5d023eabe43ea2655e4633"
+    },
+    "1805": {
+      "pdf_matches": [
+        "03-181"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-181",
+          14.111,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "8fc4e1daf2fb949718c982f42bd7c9c556e834a512b85ae859fce46e75b6f174"
+    },
+    "1657": {
+      "pdf_matches": [
+        "03-034"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-034",
+          13.582,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "d5785df56b79fab30dbc5edbb384137ba775c6350162ef4aca5d5b5be6110719"
+    },
+    "1637": {
+      "pdf_matches": [
+        "03-014"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-014",
+          12.211,
+          0.013
+        ]
+      ],
+      "official_image_sha256": "9bc107d8ba6ef5a68da25eaa346b6a1d01d8bdcb3195a26afaa3a0a54e573cb3"
+    },
+    "1833": {
+      "pdf_matches": [
+        "04-021"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-021",
+          1.329,
+          0.009
+        ],
+        [
+          "04-059",
+          38.109,
+          0.009
+        ],
+        [
+          "04-054",
+          48.64,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "38400c8278e2174a35eb336aa3c15c950f00c9be9d49a2a152c9b7123dd1093d"
+    },
+    "1838": {
+      "pdf_matches": [
+        "04-026"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-026",
+          2.681,
+          0.001
+        ]
+      ],
+      "official_image_sha256": "f7d2eb3f418679e69bda62a203626fd8b3cd28f7e1c14e503192e5acaa4dff96"
+    },
+    "1693": {
+      "pdf_matches": [
+        "03-070"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-070",
+          12.069,
+          0.012
+        ]
+      ],
+      "official_image_sha256": "14b49d2cb7fa915d812fe571d475e55dcdac16b29ae432b13529922dd00bfe59"
+    },
+    "1777": {
+      "pdf_matches": [
+        "03-153"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-153",
+          16.158,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "6ce6759a3384b7c59910d548dd71f1a02afff7936b3c43e7264dcdd30e4248ba"
+    },
+    "1660": {
+      "pdf_matches": [
+        "03-037"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-037",
+          6.485,
+          0.017
+        ]
+      ],
+      "official_image_sha256": "53b95edf051f917536cb4318d064646f9a2138a4bbce7c2bbf6fdac17261db62"
+    },
+    "1820": {
+      "pdf_matches": [
+        "04-008"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-008",
+          3.946,
+          0.005
+        ]
+      ],
+      "official_image_sha256": "feb4663d3b00ba0e434ddbb0c6f60af3ebb850bc7b45bbb48bc350d24ef28bb4"
+    },
+    "1891": {
+      "pdf_matches": [
+        "04-070"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "04-070",
+          4.64,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "f82f022d0dad31bfaafc484131e44a2b66c1cbe0a2a70bdd4e323ce394b0ae0e"
+    },
+    "1869": {
+      "pdf_matches": [
+        "04-057"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-057",
+          1.584,
+          0.006
+        ],
+        [
+          "04-022",
+          21.09,
+          0.011
+        ]
+      ],
+      "official_image_sha256": "c4978d5600bb7f40bf788cd3e4c3a0847fbcf6638cc776118ffe92e8c1341182"
+    },
+    "1645": {
+      "pdf_matches": [
+        "03-022"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-022",
+          19.084,
+          0.047
+        ]
+      ],
+      "official_image_sha256": "d4921eafa024647895ef0e8f5a2d1bf6a5a756feaa08f38b8f8ab3b83f02b0b9"
+    },
+    "1731": {
+      "pdf_matches": [
+        "03-107"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-107",
+          10.322,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "79bac120609e0b5b106f4d0f765c5320de6efb1a4226f792c6ebf345bd6fb806"
+    },
+    "1632": {
+      "pdf_matches": [
+        "03-009"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-009",
+          13.428,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "f98cf644d12edb97347e1ac6507684a43d1060aada5ae44dac4a1a3a0db799d2"
+    },
+    "1636": {
+      "pdf_matches": [
+        "03-013"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-013",
+          15.435,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "295bd63d8954b40a2640037fcaa7192f81411b0903e12bd0fbb0cf6a9a542450"
+    },
+    "1696": {
+      "pdf_matches": [
+        "03-073"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-073",
+          4.013,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "a0dcd45c68d3f7a51c5a7c626db32bb02e8ddea2ee6a50dc8a3c767b096569c1"
+    },
+    "1938": {
+      "pdf_matches": [
+        "06-009"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-009",
+          1.155,
+          0.012
+        ]
+      ],
+      "official_image_sha256": "c0c16cdbe42f75322472b6663f6411e078acbc74374426cf235de2418be9979d"
+    },
+    "1762": {
+      "pdf_matches": [
+        "03-138"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-138",
+          6.193,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "f529e5fefc759bcb15771a81c36f9335ca021e23021c596bb47f11b138791990"
+    },
+    "1634": {
+      "pdf_matches": [
+        "03-011"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-011",
+          12.565,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "acfbfaad00cc6b58355c80981c24e1126b94ba552bca7f2ff057e806f14f4881"
+    },
+    "1700": {
+      "pdf_matches": [
+        "03-076"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-076",
+          8.884,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "16a94fe7dc46896e56792a31b8f9444ae7d2cc88503b9e40ac2de8f856a9fc41"
+    },
+    "1753": {
+      "pdf_matches": [
+        "03-129"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-129",
+          3.862,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "006967ac67599d295e616e450a173209208a5dbe7ecb70756fb2d54107f9107c"
+    },
+    "1704": {
+      "pdf_matches": [
+        "03-080"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-080",
+          15.443,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "5e72c60cbb5397eb19ad25519f8dba5820937244f6c225f44352356f22a6bdce"
+    },
+    "1901": {
+      "pdf_matches": [
+        "04-080"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-080",
+          3.504,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "4e73ef19122985e5380e1a6379d669218028d4b206a55b9bf20632dd8820fd52"
+    },
+    "1761": {
+      "pdf_matches": [
+        "03-137"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-137",
+          6.945,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "c7516deb87a0437cd0a4f5a5e59f1258c823db09e7ca3200ec0b4145add0464d"
+    },
+    "1766": {
+      "pdf_matches": [
+        "03-142"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-142",
+          8.607,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "c4ef85fd0abdffa71df0d366d0afd722d144373adeea3b393b586e4695bfc86a"
+    },
+    "1639": {
+      "pdf_matches": [
+        "03-016"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-016",
+          10.409,
+          0.035
+        ]
+      ],
+      "official_image_sha256": "b086c6b67249101f8f3c419fbe154b6e0b4918238e4ff7256c28da6a9108491f"
+    },
+    "1698": {
+      "pdf_matches": [
+        "03-075"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-075",
+          12.63,
+          0.028
+        ]
+      ],
+      "official_image_sha256": "aa1727946a606fa8650f9f41f74b8343ed71fe7b8a5f95f0a8b162f4a0b12890"
+    },
+    "1785": {
+      "pdf_matches": [
+        "03-161"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-161",
+          15.373,
+          0.001
+        ]
+      ],
+      "official_image_sha256": "07fd705b3124c3d0006eaff8257477e3de0462ca0f397b8a7d24993fcad1c829"
+    },
+    "1721": {
+      "pdf_matches": [
+        "03-097"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-097",
+          14.529,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "21445ba9bbf05cafd93d050855b81fc5918cc7d64b1b6ebe6a555eb82ee517a9"
+    },
+    "1729": {
+      "pdf_matches": [
+        "03-105"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-105",
+          9.129,
+          0.013
+        ]
+      ],
+      "official_image_sha256": "3ed60b37f300c35d3081726e244bbf31a075c224e858bb63275e7b76752a156f"
+    },
+    "1900": {
+      "pdf_matches": [
+        "04-079"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-079",
+          3.504,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "4e73ef19122985e5380e1a6379d669218028d4b206a55b9bf20632dd8820fd52"
+    },
+    "1764": {
+      "pdf_matches": [
+        "03-140"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-140",
+          6.306,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "4729413596d066f91fe53016853d1ccbc4fea6c17c7f5b0ffa5a0a54c7594459"
+    },
+    "1654": {
+      "pdf_matches": [
+        "03-031"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-031",
+          8.609,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "9fefb50b7e09c21d61d89354e58602f3e3eba64935756f82e8d530f0bc2ace86"
+    },
+    "1647": {
+      "pdf_matches": [
+        "03-024"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-024",
+          7.921,
+          0.012
+        ]
+      ],
+      "official_image_sha256": "35e9af09d11f072aeafef01c1d686b3c678415b3186b2d17edd8f34e4eae3faa"
+    },
+    "2329": {
+      "pdf_matches": [
+        "10-022"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "10-022",
+          0.592,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "69a022f2000401829f784cd4afe47289d494efaebc3915d673dfcd9d87fd649f"
+    },
+    "1726": {
+      "pdf_matches": [
+        "03-102"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-102",
+          7.37,
+          0.008
+        ],
+        [
+          "03-103",
+          13.169,
+          0.018
+        ]
+      ],
+      "official_image_sha256": "0a9959983da35fa8935bfc01b55cc4666e6cc0af7bb8ddddf1f175beaeae9c8f"
+    },
+    "1625": {
+      "pdf_matches": [
+        "03-002"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-002",
+          12.726,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "afb6bdad665f1261edaa04b3be88c4fcf94f8c1734df05f4ac39b00c6ad00cbf"
+    },
+    "1899": {
+      "pdf_matches": [
+        "04-078"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "04-078",
+          4.391,
+          0.001
+        ]
+      ],
+      "official_image_sha256": "6e47b190f9dfa85dd67182bd83c1fe6e9952b5c98597d7a47cfae1d8e8dcb8cd"
+    },
+    "1819": {
+      "pdf_matches": [
+        "04-007"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-007",
+          3.939,
+          0.007
+        ],
+        [
+          "04-004",
+          11.845,
+          0.006
+        ],
+        [
+          "04-019",
+          14.557,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "feb4663d3b00ba0e434ddbb0c6f60af3ebb850bc7b45bbb48bc350d24ef28bb4"
+    },
+    "2340": {
+      "pdf_matches": [
+        "10-033"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "10-033",
+          1.651,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "08b2fa17f093e208088e4df96090107f3fa1966b2555fccd493384d5c6000f08"
+    },
+    "1296": {
+      "pdf_matches": [
+        "01-297"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-297",
+          12.36,
+          0.023
+        ]
+      ],
+      "official_image_sha256": "809f4ced7814666247941d27798eb092ef451bfd61990851a0b48324895c1b34"
+    },
+    "1692": {
+      "pdf_matches": [
+        "03-069"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-069",
+          11.09,
+          0.025
+        ]
+      ],
+      "official_image_sha256": "e576ee8ca78804e2f19c5c57a6b0179b2c45c395170dec0d842f957a77cce0f3"
+    },
+    "1649": {
+      "pdf_matches": [
+        "03-026"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-026",
+          5.795,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "1851b8629f3d27f075e8645a64cddd843685739a842ff50d8bfc8b37bef33010"
+    },
+    "1892": {
+      "pdf_matches": [
+        "04-071"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "04-071",
+          4.64,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "f82f022d0dad31bfaafc484131e44a2b66c1cbe0a2a70bdd4e323ce394b0ae0e"
+    },
+    "1877": {
+      "pdf_matches": [
+        "04-044"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-044",
+          2.839,
+          0.007
+        ],
+        [
+          "04-046",
+          30.215,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "5921efc8b067b155d2d966513271ae0c3c45ed0b7007c2b187b0cfe7ea3ed685"
+    },
+    "1811": {
+      "pdf_matches": [
+        "03-187"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-187",
+          6.89,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "b276eeae21ac40c1494ecd810a703637f8b5e4021b3b65a376302a64fda14144"
+    },
+    "1868": {
+      "pdf_matches": [
+        "04-056"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-056",
+          1.628,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "c4978d5600bb7f40bf788cd3e4c3a0847fbcf6638cc776118ffe92e8c1341182"
+    },
+    "1756": {
+      "pdf_matches": [
+        "03-132"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-132",
+          1.437,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "a96a232c94e223d8b6a991f2e5c1354a0f4546172aa98fd71f854f923fe48ecc"
+    },
+    "1799": {
+      "pdf_matches": [
+        "03-175"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-175",
+          13.869,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "6a78caee82698a8f8276b6d854b28096fde7641b5555f81f4033afd60c6d9d34"
+    },
+    "1583": {
+      "pdf_matches": [
+        "02-035"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "02-035",
+          7.632,
+          0.005
+        ],
+        [
+          "02-036",
+          90.031,
+          0.129
+        ]
+      ],
+      "official_image_sha256": "1851b8629f3d27f075e8645a64cddd843685739a842ff50d8bfc8b37bef33010"
+    },
+    "1760": {
+      "pdf_matches": [
+        "03-136"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-136",
+          2.047,
+          0.022
+        ]
+      ],
+      "official_image_sha256": "b43719bcf058a4f32a1cb424ff10dae51e54a729606c341d296117e71f0f7c2c"
+    },
+    "1738": {
+      "pdf_matches": [
+        "03-114"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-114",
+          11.787,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "17318d1042e185d45b2266309779dc9259d53c4a8293e2b42857604434db6825"
+    },
+    "1826": {
+      "pdf_matches": [
+        "04-014"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-014",
+          3.02,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "dadf0761d0cc767aa79f5803951c751000232beeb5a0ced17a3c60e8319e9f17"
+    },
+    "1207": {
+      "pdf_matches": [
+        "01-208"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-208",
+          15.574,
+          0.021
+        ]
+      ],
+      "official_image_sha256": "4eb2a66cd26c29c5ed318adc565f18c417209ad1a6f869f8f21d5afd17a1767a"
+    },
+    "1633": {
+      "pdf_matches": [
+        "03-010"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-010",
+          14.054,
+          0.046
+        ]
+      ],
+      "official_image_sha256": "a965562cbc68b460292a4bf984aeabb58537a442e8ea07e58e51dfe104e13232"
+    },
+    "1846": {
+      "pdf_matches": [
+        "04-034"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-034",
+          3.849,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "d8d48581c1528eaaaaa042e386eeefad6adda0c2930683aed225e95d968b0149"
+    },
+    "1672": {
+      "pdf_matches": [
+        "03-049"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-049",
+          14.131,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "d30467882fa82807c22d143fc7e369f43fac4d7608d105f655ed2da3996f468e"
+    },
+    "1635": {
+      "pdf_matches": [
+        "03-012"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-012",
+          14.923,
+          0.024
+        ]
+      ],
+      "official_image_sha256": "c196547c1c7d7c4202c4ba3b1d919a12c0f3ee861da805ea29d03f2cab7f518a"
+    },
+    "1876": {
+      "pdf_matches": [
+        "04-060"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-060",
+          2.832,
+          0.005
+        ]
+      ],
+      "official_image_sha256": "5921efc8b067b155d2d966513271ae0c3c45ed0b7007c2b187b0cfe7ea3ed685"
+    },
+    "1793": {
+      "pdf_matches": [
+        "03-169"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-169",
+          15.542,
+          0.016
+        ]
+      ],
+      "official_image_sha256": "af0352e88b11904a653d894c2042610996923373bdced465660ee9fb3fcb91f3"
+    },
+    "1828": {
+      "pdf_matches": [
+        "04-016"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-016",
+          1.426,
+          0.006
+        ],
+        [
+          "04-020",
+          15.228,
+          0.006
+        ],
+        [
+          "04-003",
+          16.234,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "059bf8c45e4da4fb661217dc4bdf2065a657378eae204de9f6b1067dab371779"
+    },
+    "1897": {
+      "pdf_matches": [
+        "04-076"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-076",
+          1.504,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "ae69262ef371c6a3c814863fabdbfe440f0d6dc5be46dbae96053bef7b29d534"
+    },
+    "1703": {
+      "pdf_matches": [
+        "03-079"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-079",
+          15.206,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "3fd79e7657cdbabeadf15aae2b170eab8041d50b1692011610c0b7aeef893ede"
+    },
+    "1385": {
+      "pdf_matches": [
+        "01-386"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "01-386",
+          1.583,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "ca597fd4c675f553decb949c9e2864d3512b81fe16c1852d7a60b78384f65b04"
+    },
+    "1667": {
+      "pdf_matches": [
+        "03-044"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-044",
+          12.044,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "a33e342cc67af2b9a910ad8cd85026b4418200c06bbbd838214047e7d4a56cb1"
+    },
+    "1822": {
+      "pdf_matches": [
+        "04-010"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-010",
+          1.466,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "c350cf86574a3b910d1cb002c095abbc55a7772c94f4addf5a8c0a952b9b066e"
+    },
+    "1748": {
+      "pdf_matches": [
+        "03-124"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-124",
+          10.614,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "e736320df231e3202a872ada487dd46de4943c79a4eeb63e5e0102b8f0ad476b"
+    },
+    "1894": {
+      "pdf_matches": [
+        "04-073"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-073",
+          1.672,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "82b298036384f84c6ebcfb71acc2a99e109321eddad0d09f3857d225dc275472"
+    },
+    "1853": {
+      "pdf_matches": [
+        "04-041"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-041",
+          1.161,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "ceaa55c1bfef1fcb964861996d2e969db94398514a80037bd54cc00045894d14"
+    },
+    "1197": {
+      "pdf_matches": [
+        "01-198"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-198",
+          8.457,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "5179dbcbd81493fa013d3d3ee516b1bf6539376958cacf5f58aa56290c0a1faa"
+    },
+    "1496": {
+      "pdf_matches": [
+        "01-497"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "01-497",
+          3.004,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "cb7f6b46350f4eaf8539d6bbd9d3f3a2931ddca689f4413d998ae6dc951259b2"
+    },
+    "1841": {
+      "pdf_matches": [
+        "04-029"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-029",
+          2.914,
+          0.008
+        ],
+        [
+          "04-025",
+          17.438,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "898f381eba32888645691c5ac36c883d643c9abe3d699f4154a2dbabec742967"
+    },
+    "1497": {
+      "pdf_matches": [
+        "01-498"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-498",
+          5.359,
+          0.014
+        ]
+      ],
+      "official_image_sha256": "7bd4d14892c935c3cc35eff7e80e7fb050f07ad5e5d973d4b893ba38045904db"
+    },
+    "1522": {
+      "pdf_matches": [
+        "01-523"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-523",
+          18.659,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "64064696eb9a83a7d0fad1198bba08726695624b644268bce5857fa35a84fe7e"
+    },
+    "1516": {
+      "pdf_matches": [
+        "01-517"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-517",
+          54.425,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "915d0f1f2a1190844ad0942f6824b63f087c7a73009cc62fb378147a01e4c940"
+    },
+    "1706": {
+      "pdf_matches": [
+        "03-082"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-082",
+          8.488,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "0812f8d48e096e4435fe50d8d707b8deeaec66308f0a3ca2247f2eafd03f4e16"
+    },
+    "1716": {
+      "pdf_matches": [
+        "03-092"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-092",
+          17.473,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "cb26d8850da3b3e0c85ec371d1a47e21d4b8778cb7c7ddabd173e87d865dd9c7"
+    },
+    "1674": {
+      "pdf_matches": [
+        "03-051"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-051",
+          10.642,
+          0.017
+        ]
+      ],
+      "official_image_sha256": "16eedfb6ede0f36557dcdfd3f129c493c5d6683e3f668185892890f9bf84a7c7"
+    },
+    "1708": {
+      "pdf_matches": [
+        "03-084"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-084",
+          14.541,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "9afc0297769d8a6de9de603e46955856cf40861686aed99f8d1e2d326c41c87d"
+    },
+    "1934": {
+      "pdf_matches": [
+        "06-005"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-005",
+          1.228,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "6bdf9152044a397d800c7aafa48b57ea10f2e8014e6a6381c58a0685c8a475d3"
+    },
+    "1870": {
+      "pdf_matches": [
+        "04-038"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-038",
+          2.17,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "4ff5a4bebbdb714a77c605f6951c6117cfa3b4664894870a58b28d2be54e0e44"
+    },
+    "1741": {
+      "pdf_matches": [
+        "03-117"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-117",
+          15.766,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "06be9afe8e0494efbe5aafb002091ec891be975ce6868e607f572e1938dc3122"
+    },
+    "1795": {
+      "pdf_matches": [
+        "03-171"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-171",
+          39.878,
+          0.365
+        ]
+      ],
+      "official_image_sha256": "648e09a909159cd442ac2e57c2eab275ff3638ebe777b9f30f615fbccc0bf617"
+    },
+    "1823": {
+      "pdf_matches": [
+        "04-011"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-011",
+          2.295,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "30164967f09e57bf84627f0301eadc37a4867a279d0ca510517b4f3c4504857c"
+    },
+    "1831": {
+      "pdf_matches": [
+        "04-019"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-019",
+          2.06,
+          0.006
+        ],
+        [
+          "04-004",
+          16.417,
+          0.002
+        ],
+        [
+          "04-007",
+          16.65,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "96c25d2d42c751a239fad85d68e67ed42e1e00ec2a0544901d9d35c766189ede"
+    },
+    "1883": {
+      "pdf_matches": [
+        "04-049"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-049",
+          2.394,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "6aeda1c5fea8084ddd9d1c3827252377ac81950fa9dfc57dcc6479e7dd4d669a"
+    },
+    "1710": {
+      "pdf_matches": [
+        "03-086"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-086",
+          8.487,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "b7ac1a71907740adf84781296fb0a712fbae334538b69a53ab7ca623d8752182"
+    },
+    "1513": {
+      "pdf_matches": [
+        "01-514"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-514",
+          54.091,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "2edf6096e57088d0528f9afbe35def6e8f2e2bed0e0e77f87dfb57537ac80dab"
+    },
+    "1687": {
+      "pdf_matches": [
+        "03-064"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-064",
+          9.247,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "e255a38ba96bde413f87740bcd922c1a5fbd368f8870bacf3058adb5c11bdfa9"
+    },
+    "1638": {
+      "pdf_matches": [
+        "03-015"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-015",
+          12.564,
+          0.013
+        ]
+      ],
+      "official_image_sha256": "a0fcf7d276ff955685e33bac9692abbb62d024ddb9281cc070685e88b0358efa"
+    },
+    "1880": {
+      "pdf_matches": [
+        "04-047"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-047",
+          3.572,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "c53ccfd4d12b97b4b4b1a7604047e8b408812d964648ecfb84ec6e3ad3ef614e"
+    },
+    "1720": {
+      "pdf_matches": [
+        "03-096"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-096",
+          20.877,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "e1e11cc05ca7351871bb29ae5c84d4c0e55637bf5e0fe3725e7d44289b688638"
+    },
+    "1671": {
+      "pdf_matches": [
+        "03-048"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-048",
+          10.5,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "08e120df14085b1db1f9a5cab16029b570594b2e6ccd230e17c63026cdcbb26e"
+    },
+    "1717": {
+      "pdf_matches": [
+        "03-093"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-093",
+          21.768,
+          0.014
+        ]
+      ],
+      "official_image_sha256": "d30c1bdad35d1d0ecaf0101b7c8a3d55ee67231198700339abfe86de439a0165"
+    },
+    "1712": {
+      "pdf_matches": [
+        "03-088"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-088",
+          6.787,
+          0.014
+        ]
+      ],
+      "official_image_sha256": "6e48599c76624f8bc3a6b078c1ef260442364c07df989293effe1ad053b63586"
+    },
+    "1866": {
+      "pdf_matches": [
+        "04-054"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-054",
+          2.601,
+          0.0
+        ],
+        [
+          "04-021",
+          48.818,
+          0.016
+        ],
+        [
+          "04-059",
+          50.586,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "f1c7f4426900b465f0f83be1e8181b0a825535bd5b5fe79b8abaab7983ca0445"
+    },
+    "1781": {
+      "pdf_matches": [
+        "03-157"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-157",
+          14.977,
+          0.014
+        ]
+      ],
+      "official_image_sha256": "0a2e5cf9b4f51f4b952e4d859aa3532b58004aff517a68d84652b7317bb3232e"
+    },
+    "1776": {
+      "pdf_matches": [
+        "03-152"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-152",
+          19.339,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "65f2a67b9a0c570ef68dafebf7856c104d2369af3c212a832f23f153351f1b2b"
+    },
+    "1775": {
+      "pdf_matches": [
+        "03-151"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-151",
+          14.225,
+          0.032
+        ]
+      ],
+      "official_image_sha256": "7d3e99a19c5eea52a29ea601a1ab8f384c0d69586cf2f9a5d7e1a888c7ec8663"
+    },
+    "2330": {
+      "pdf_matches": [
+        "10-023"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "10-023",
+          0.926,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "b232c7f493226fc2cb63a6ee76c1a4b3b7e7873c8ad74044157fe9d3de2aa0cd"
+    },
+    "1825": {
+      "pdf_matches": [
+        "04-013"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-013",
+          3.018,
+          0.002
+        ],
+        [
+          "04-032",
+          23.496,
+          0.002
+        ],
+        [
+          "04-024",
+          25.061,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "1951373e8651623296ab12e084d4739857fd75893fadbcf5b8042dcdb1d85fdd"
+    },
+    "2000001": {
+      "pdf_matches": [],
+      "method": "unconfirmed_image_correspondence",
+      "comparison_scores": [],
+      "official_image_sha256": null
+    },
+    "1794": {
+      "pdf_matches": [
+        "03-170"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-170",
+          18.507,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "aec0d572215441e07c035813a89f8b0c145262ed488ee32b98bd0f2650e5d9c1"
+    },
+    "1851": {
+      "pdf_matches": [
+        "04-039"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-039",
+          2.073,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "f350cd257e864ada4e480ef5224e3947921b76014808b2db3b231e394ab12eff"
+    },
+    "1817": {
+      "pdf_matches": [
+        "04-005"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-005",
+          1.456,
+          0.006
+        ],
+        [
+          "04-069",
+          39.184,
+          0.004
+        ],
+        [
+          "04-050",
+          44.76,
+          0.005
+        ]
+      ],
+      "official_image_sha256": "e9c6189ed5ec8dd0c1b30139898735cef6b9e861eaea68f610cc15fd80da9c6f"
+    },
+    "1515": {
+      "pdf_matches": [
+        "01-516"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-516",
+          54.08,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "7d16945fa6730edd9ed46c27e76db3acb6300305b184af95b6d61dedab6691cd"
+    },
+    "1519": {
+      "pdf_matches": [
+        "01-520"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-520",
+          55.275,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "b1f3b1b01b9ee9aac191cdb163ed1e24b7b4d37200b1bc82f4c4b3ca3906400b"
+    },
+    "1595": {
+      "pdf_matches": [
+        "02-047"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "02-047",
+          15.314,
+          0.045
+        ]
+      ],
+      "official_image_sha256": "f46cc57fe1e3a3c996cc487c41b2122cb758aae52fd2ec25c583a16ba41ce98c"
+    },
+    "1652": {
+      "pdf_matches": [
+        "03-029"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-029",
+          7.493,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "7c3d7717595f984cfee3375394435bb4596e1d32a04f4c0bd71b9a99d18da3a5"
+    },
+    "1798": {
+      "pdf_matches": [
+        "03-174"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-174",
+          75.789,
+          0.031
+        ]
+      ],
+      "official_image_sha256": "370d953e6e4d6dd59d6368d5149bca373de1664c5b692541c22c1b50ab9dac08"
+    },
+    "1818": {
+      "pdf_matches": [
+        "04-006"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-006",
+          1.467,
+          0.011
+        ],
+        [
+          "04-023",
+          23.232,
+          0.011
+        ]
+      ],
+      "official_image_sha256": "e9c6189ed5ec8dd0c1b30139898735cef6b9e861eaea68f610cc15fd80da9c6f"
+    },
+    "1834": {
+      "pdf_matches": [
+        "04-022"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-022",
+          1.329,
+          0.009
+        ],
+        [
+          "04-057",
+          20.825,
+          0.009
+        ]
+      ],
+      "official_image_sha256": "38400c8278e2174a35eb336aa3c15c950f00c9be9d49a2a152c9b7123dd1093d"
+    },
+    "1803": {
+      "pdf_matches": [
+        "03-179"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-179",
+          7.488,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "201870ff0d43656397c79d0c264540632ed8dca7ecf8f738064ac6beccb06ad3"
+    },
+    "1843": {
+      "pdf_matches": [
+        "04-031"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-031",
+          1.25,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "70ac1a9d53ab9caea545cf3b45ecd9cd6a1a6e0b26a6caac58d4be2d316af470"
+    },
+    "1751": {
+      "pdf_matches": [
+        "03-127"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-127",
+          1.711,
+          0.003
+        ]
+      ],
+      "official_image_sha256": "77159f9a28f5502c1ad0d70f597a93db2ea024bc22c430745be5e143ae67d7da"
+    },
+    "1596": {
+      "pdf_matches": [
+        "02-048"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "02-048",
+          13.129,
+          0.045
+        ]
+      ],
+      "official_image_sha256": "83879cc3d84856229aea3f33a586d0786af559e83e45aabdda06046394856493"
+    },
+    "1801": {
+      "pdf_matches": [
+        "03-177"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-177",
+          113.858,
+          0.32
+        ]
+      ],
+      "official_image_sha256": "926fac93ab46503c80c1bf37ddaefb9ed6adafa707a7f1aba4431abe0a41eb0a"
+    },
+    "1860": {
+      "pdf_matches": [
+        "04-048"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-048",
+          3.576,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "c53ccfd4d12b97b4b4b1a7604047e8b408812d964648ecfb84ec6e3ad3ef614e"
+    },
+    "1524": {
+      "pdf_matches": [
+        "01-525"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-525",
+          7.431,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "c4ef85fd0abdffa71df0d366d0afd722d144373adeea3b393b586e4695bfc86a"
+    },
+    "1679": {
+      "pdf_matches": [
+        "03-056"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-056",
+          8.465,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "45c0fd1c1b0065c2519759dd7d98b665735e372ffba5c9b094cc96e32439ff6b"
+    },
+    "1884": {
+      "pdf_matches": [
+        "04-064"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-064",
+          1.826,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "d5089abf6428fd92e1c7b849a65d8ba9ef739478dd2428ee316c15b5fd56b024"
+    },
+    "1282": {
+      "pdf_matches": [
+        "01-283"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-283",
+          19.759,
+          0.045
+        ]
+      ],
+      "official_image_sha256": "044b78e60207ca93a767346ad1fb054eb57059c03e620c525fcd3521091135a0"
+    },
+    "1644": {
+      "pdf_matches": [
+        "03-021"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-021",
+          9.779,
+          0.02
+        ]
+      ],
+      "official_image_sha256": "d648dcba69613f7d129b6951dce8bf15f0fbf56d040f437884b7d9c4f2dafcdf"
+    },
+    "1252": {
+      "pdf_matches": [],
+      "method": "unconfirmed_image_correspondence",
+      "comparison_scores": [],
+      "official_image_sha256": "14a4d4bdfaf4841b10d5238e6c3ec1954e3db6720a94f4140b523189f86c117e"
+    },
+    "1499": {
+      "pdf_matches": [
+        "01-500"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-500",
+          4.041,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "b3e218fae4be35d7d0a111a16fa65a046d2f011c06cdbfb0cc41512141baee54"
+    },
+    "1572": {
+      "pdf_matches": [],
+      "method": "unconfirmed_image_correspondence",
+      "comparison_scores": [],
+      "official_image_sha256": "395ca163004f178e97426de00d759b36f7b7a058fd2c705a3dbb8dae2070715d"
+    },
+    "1855": {
+      "pdf_matches": [
+        "04-043"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-043",
+          2.801,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "5921efc8b067b155d2d966513271ae0c3c45ed0b7007c2b187b0cfe7ea3ed685"
+    },
+    "1944": {
+      "pdf_matches": [
+        "06-015"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-015",
+          1.177,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "abf0755581129bc0d647f8abeecbd32144c6a9141f9ec2e04ebc119983d9a250"
+    },
+    "1517": {
+      "pdf_matches": [
+        "01-518"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-518",
+          55.351,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "bc26887a4740793f78ed3c479096b5e1e67e3a4cb0424c66c9f9d65c8bcea847"
+    },
+    "1758": {
+      "pdf_matches": [
+        "03-134"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-134",
+          1.082,
+          0.001
+        ]
+      ],
+      "official_image_sha256": "a5af6d74ff9316834199757f088410a15729a86acecf41f8594e07691ec509f7"
+    },
+    "1744": {
+      "pdf_matches": [
+        "03-120"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-120",
+          16.144,
+          0.008
+        ]
+      ],
+      "official_image_sha256": "e933d5b5232f83c0b95a8d6ff48b3334f44c4eef55189470a80b2a690b04ffec"
+    },
+    "1854": {
+      "pdf_matches": [
+        "04-042"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-042",
+          1.161,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "ceaa55c1bfef1fcb964861996d2e969db94398514a80037bd54cc00045894d14"
+    },
+    "1509": {
+      "pdf_matches": [
+        "01-510"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-510",
+          10.372,
+          0.01
+        ]
+      ],
+      "official_image_sha256": "174b661b4cdd4152d701ffe4f9d08883b4e3fd99c9f6e1f1af3f3b30a255c68a"
+    },
+    "1200": {
+      "pdf_matches": [
+        "01-201"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-201",
+          8.431,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "5179dbcbd81493fa013d3d3ee516b1bf6539376958cacf5f58aa56290c0a1faa"
+    },
+    "1432": {
+      "pdf_matches": [
+        "01-433"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-433",
+          21.251,
+          0.013
+        ]
+      ],
+      "official_image_sha256": "8c3f4942434182abfa470b36a1e01ba13d3b740cdf2ce94c2ead19af9b9919c8"
+    },
+    "1523": {
+      "pdf_matches": [
+        "01-524"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-524",
+          10.062,
+          0.016
+        ]
+      ],
+      "official_image_sha256": "c24829a276378cb7d19720e187cc6e76252dc6d2cf130b394bcc21dcbd41d6df"
+    },
+    "1871": {
+      "pdf_matches": [
+        "04-058"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-058",
+          2.334,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "4ff5a4bebbdb714a77c605f6951c6117cfa3b4664894870a58b28d2be54e0e44"
+    },
+    "1750": {
+      "pdf_matches": [
+        "03-126"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "03-126",
+          1.846,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "46cef9c96accd7b4971cba643c50e00846d0b81c20c4b1938e08f76ee3d3c2fe"
+    },
+    "1286": {
+      "pdf_matches": [
+        "01-287"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-287",
+          12.628,
+          0.016
+        ]
+      ],
+      "official_image_sha256": "24686220682f4abd21a1cd85d9b56ebe948a814248101b4adea0da5368206c7a"
+    },
+    "1885": {
+      "pdf_matches": [
+        "04-063"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-063",
+          1.827,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "d5089abf6428fd92e1c7b849a65d8ba9ef739478dd2428ee316c15b5fd56b024"
+    },
+    "1786": {
+      "pdf_matches": [
+        "03-162"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-162",
+          19.348,
+          0.007
+        ]
+      ],
+      "official_image_sha256": "414fd72051b994076955b37c3c5a58400408e2edfcc7bcaa7bc96949b8b95508"
+    },
+    "1947": {
+      "pdf_matches": [
+        "06-018"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-018",
+          1.025,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "b232c7f493226fc2cb63a6ee76c1a4b3b7e7873c8ad74044157fe9d3de2aa0cd"
+    },
+    "1945": {
+      "pdf_matches": [
+        "06-016"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-016",
+          1.159,
+          0.002
+        ]
+      ],
+      "official_image_sha256": "2e151042af4fce7ead2cdac10dbe10f77fad6ae9ffe449c6ec8d7435ca346e2b"
+    },
+    "1730": {
+      "pdf_matches": [
+        "03-106"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-106",
+          8.918,
+          0.035
+        ]
+      ],
+      "official_image_sha256": "4afffa341403651106e52e1a2f7a65bc4156fa9728418b0a104860e448ac75e8"
+    },
+    "1861": {
+      "pdf_matches": [
+        "04-049"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "04-049",
+          2.394,
+          0.004
+        ]
+      ],
+      "official_image_sha256": "6aeda1c5fea8084ddd9d1c3827252377ac81950fa9dfc57dcc6479e7dd4d669a"
+    },
+    "1702": {
+      "pdf_matches": [
+        "03-078"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "03-078",
+          16.094,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "685f3cde652f9fbf369a77f6533513bef202b2489fdf614e1bfbce5b17da035b"
+    },
+    "1943": {
+      "pdf_matches": [
+        "06-014"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-014",
+          1.078,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "d7621597a9e9a4e5c2b3512f70f8a9d4bb19e3004a47b69f6a2810e2bd83c143"
+    },
+    "1942": {
+      "pdf_matches": [
+        "06-013"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-013",
+          1.508,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "5b78e93041926b1e4952ff32c4638add340e4ed3ff58128e835eba102045d142"
+    },
+    "1941": {
+      "pdf_matches": [
+        "06-012"
+      ],
+      "method": "rendered_image_comparison",
+      "comparison_scores": [
+        [
+          "06-012",
+          0.308,
+          0.006
+        ]
+      ],
+      "official_image_sha256": "23d51fbb01587dd80ae3d40dd122b9551828488276d43a7ef9a1d3a8c9a96282"
+    },
+    "1521": {
+      "pdf_matches": [
+        "01-522"
+      ],
+      "method": "visual_review",
+      "comparison_scores": [
+        [
+          "01-522",
+          18.616,
+          0.0
+        ]
+      ],
+      "official_image_sha256": "64064696eb9a83a7d0fad1198bba08726695624b644268bce5857fa35a84fe7e"
+    }
+  }
+}

@@ -1,0 +1,1728 @@
+[
+  {
+    "input": {
+      "id": "1181",
+      "topic": 1,
+      "question": "Vodič nesmie pri cúvaní",
+      "answer": "ohroziť ostatných účastníkov cestnej premávky.",
+      "image": null,
+      "pdf_matches": [
+        "01-182"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "za zníženej viditeľnosti rozsvietiť stretávacie svetlomety.",
+        "obmedziť ani ohroziť ostatných účastníkov cestnej premávky."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1181",
+      "distractors": [
+        {
+          "text": "za zníženej viditeľnosti rozsvietiť stretávacie svetlomety.",
+          "reason": "Using dipped headlights in poor visibility is not forbidden by the reversing rule.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "vždy cúvať bez rozsvietenia spätných svetiel.",
+          "reason": "The rule does not prohibit the use of reversing lights.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "zastaviť pri cúvaní, keď je za vozidlom chodec.",
+          "reason": "Stopping can be necessary to avoid danger to a pedestrian.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "znížiť rýchlosť pri cúvaní, aj keď je to potrebné pre bezpečnosť.",
+          "reason": "Safety may require slowing while reversing.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced or checked the previously ambiguous alternatives."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1047",
+      "topic": 1,
+      "question": "Vodič nesmie odovzdať vedenie vozidla osobe, ktorá",
+      "answer": "je pod vplyvom alkoholu alebo inej návykovej látky.",
+      "image": null,
+      "pdf_matches": [
+        "01-048"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "nemá najmenej dvojročnú prax vo vedení takéhoto vozidla.",
+        "spĺňa podmienky ustanovené zákonom o cestnej premávke, je však mladšia ako 21 rokov."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "nespĺňa podmienky na vedenie vozidla ustanovené zákonom o cestnej premávke."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1047",
+      "distractors": [
+        {
+          "text": "nemá najmenej dvojročnú prax vo vedení takéhoto vozidla.",
+          "reason": "The rule does not impose a universal two-year driving experience requirement.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "spĺňa podmienky ustanovené zákonom o cestnej premávke, je však mladšia ako 21 rokov.",
+          "reason": "A qualified driver is not automatically excluded for being under 21.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "má príslušné vodičské oprávnenie a spĺňa ostatné zákonné podmienky.",
+          "reason": "A qualified and otherwise eligible driver is not categorically excluded.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "nepozná zamýšľanú trasu jazdy.",
+          "reason": "Not knowing the route alone is not the stated prohibition.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a true, incomplete or ambiguous alternative."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1055",
+      "topic": 1,
+      "question": "Vodič nesmie",
+      "answer": "používať hanlivé gestá voči ostatným účastníkom cestnej premávky.",
+      "image": null,
+      "pdf_matches": [
+        "01-056"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "znížiť náhle rýchlosť jazdy za žiadnych okolností.",
+        "zastaviť vľavo na jednosmernej ceste."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "ohroziť chodcov na chodníku, cyklistov na cestičke pre cyklistov, chodcov a cyklistov pri odbočovaní, pri vchádzaní na cestu a pri otáčaní alebo pri cúvaní.",
+        "poškodzovať životné prostredie, najmä jazdou po verejnej zeleni alebo cestnej zeleni.",
+        "prekážať v jazde rýchlejšie idúcim vozidlám a obmedzovať plynulosť cestnej premávky.",
+        "viesť vozidlo po požití lieku v čase, keď liek môže znížiť jeho schopnosť viesť vozidlo.",
+        "vyhadzovať z vozidla predmety a obťažovať ostatných účastníkov cestnej premávky ani iné osoby rozstrekovaním kaluží a blata.",
+        "znížiť náhle rýchlosť jazdy alebo náhle zastaviť, ak to nevyžaduje bezpečnosť cestnej premávky."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1055",
+      "distractors": [
+        {
+          "text": "znížiť náhle rýchlosť jazdy za žiadnych okolností.",
+          "reason": "A sudden speed reduction may be required by safety.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "zastaviť vľavo na jednosmernej ceste.",
+          "reason": "On a one-way road stopping at the left can be permitted.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "upozorniť ostatných vodičov na nebezpečenstvo gestom.",
+          "reason": "A non-abusive warning gesture is not categorically forbidden by this provision.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "ukazovať smer jazdy rukou, ak smerové svetlá nefungujú.",
+          "reason": "Hand signals can indicate direction when required.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1110",
+      "topic": 1,
+      "question": "Tam, kde sa dva jazdné pruhy zbiehajú do jedného jazdného pruhu tak, že nie je zrejmé, ktorý z nich je priebežný, vodič jazdiaci v ľavom jazdnom pruhu je povinný dať prednosť v jazde vodičovi v pravom jazdnom pruhu, to neplatí",
+      "answer": "pri súbežnej jazde, kedy vodič idúci v pravom jazdnom pruhu je povinný umožniť vodičovi prvého vozidla v ľavom jazdnom pruhu zaradenie sa do kolóny idúcich vozidiel, ak ten dáva znamenie o zmene smeru jazdy vpravo.",
+      "image": null,
+      "pdf_matches": [
+        "01-111"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "ak vodič jazdiaci v ľavom jazdnom pruhu vedie zvláštne motorové vozidlo.",
+        "ak vodič jazdiaci v ľavom jazdnom pruhu vedie nákladný automobil s najväčšou prípustnou celkovou hmotnosťou presahujúcou 3 500 kg."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1110",
+      "distractors": [
+        {
+          "text": "ak vodič jazdiaci v ľavom jazdnom pruhu vedie zvláštne motorové vozidlo.",
+          "reason": "A special motor vehicle alone does not create the stated exception.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "ak vodič jazdiaci v ľavom jazdnom pruhu vedie nákladný automobil s najväčšou prípustnou celkovou hmotnosťou presahujúcou 3 500 kg.",
+          "reason": "A heavy truck alone does not create the stated exception.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "pri jazde mimo kolóny, ak vodič v pravom pruhu dáva znamenie vľavo.",
+          "reason": "The keyed exception concerns parallel traffic with a signal to the right.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "vždy, keď sa ľavý jazdný pruh skončí.",
+          "reason": "A lane ending by itself does not replace the stated parallel-traffic conditions.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "pdf-07-018",
+      "topic": 7,
+      "question": "Týždenný čas jazdy vodiča v medzinárodnej doprave nesmie presiahnuť",
+      "answer": "56 hodín.",
+      "image": null,
+      "pdf_matches": [
+        "07-018"
+      ],
+      "kind": "pdf",
+      "groups": [
+        "C",
+        "CE",
+        "D",
+        "DE"
+      ],
+      "existing_wrong": [],
+      "need": 4,
+      "version_note": "",
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "pdf-07-018",
+      "distractors": [
+        {
+          "text": "60 hodín.",
+          "reason": "The stated weekly maximum is 56 hours, not 60.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "limit 48 hodín za týždeň bez akejkoľvek výnimky.",
+          "reason": "The stated weekly driving limit is 56 hours.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "90 hodín.",
+          "reason": "Ninety hours is not the stated single-week maximum.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "limit 45 hodín za týždeň bez akejkoľvek výnimky.",
+          "reason": "The stated weekly driving limit is 56 hours.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Repaired threshold, split-period or wording ambiguity."
+      ],
+      "image_inspected": false
+    },
+    "file": "part4b"
+  },
+  {
+    "input": {
+      "id": "1146",
+      "topic": 1,
+      "question": "Vodič nesmie pri predchádzaní",
+      "answer": "ohroziť ani obmedziť vodiča vozidla, pred ktoré sa po predídení zaraďuje.",
+      "image": null,
+      "pdf_matches": [
+        "01-147"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "zvyšovať rýchlosť jazdy.",
+        "obmedziť vodiča vozidla idúceho za ním."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1146",
+      "distractors": [
+        {
+          "text": "zvyšovať rýchlosť jazdy.",
+          "reason": "Acceleration may be necessary during a safe pass.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "obmedziť vodiča vozidla idúceho za ním.",
+          "reason": "The source prohibition for the vehicle passed is no danger or obstruction.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "zvýšiť rýchlosť počas predchádzania ani vtedy, keď je to potrebné.",
+          "reason": "A safe pass may require increasing speed.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "použiť smerové svetlá pri zaraďovaní sa späť do pruhu.",
+          "reason": "A direction signal is required for the manoeuvre.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a duplicate, malformed, or potentially correct option."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1040",
+      "topic": 1,
+      "question": "Vodič nesmie viesť motorové vozidlo bez príslušného vodičského oprávnenia; to neplatí, ak",
+      "answer": "sa podrobuje skúške z vedenia motorového vozidla.",
+      "image": null,
+      "pdf_matches": [
+        "01-041"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "má povolenú jazdu okresným úradom.",
+        "má povolenú jazdu odborom dopravy mestského alebo obecného úradu."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1040",
+      "distractors": [
+        {
+          "text": "má povolenú jazdu okresným úradom.",
+          "reason": "Permission from a district office is not the source-key exception.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "má povolenú jazdu odborom dopravy mestského alebo obecného úradu.",
+          "reason": "Municipal transport-office permission is not the source-key exception.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "sa chce vopred pripraviť na skúšku bez oprávneného dozoru.",
+          "reason": "Practising alone is not the source-key examination exception.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "má iba občiansky preukaz a jazdí po verejnej ceste.",
+          "reason": "An identity card alone is not the relevant driving entitlement.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a duplicate, ambiguous or grammatically unsuitable option."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1116",
+      "topic": 1,
+      "question": "Pri hustote cestnej premávky, ktorá vyvolá vznik kolóny stojacich vozidiel na diaľnici alebo na smerovo rozdelenej ceste mimo obce s najmenej dvomi jazdnými pruhmi v jednom smere jazdy, je vodič vozidla povinný",
+      "answer": "vykonať taký jazdný úkon, ktorý umožní vytvorenie záchranárskej uličky v strede medzi dvoma jazdnými pruhmi pri súbežnej jazde.",
+      "image": null,
+      "pdf_matches": [
+        "01-117"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "okamžite zastaviť vozidlo.",
+        "vykonať taký jazdný úkon, ktorý umožní vytvorenie záchranárskej uličky v strede medzi dvoma jazdnými pruhmi, ak to vyžaduje plynulosť cestnej premávky."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1116",
+      "distractors": [
+        {
+          "text": "zastať bez ohľadu na to, či tým zablokuje záchranársku uličku.",
+          "reason": "The driver must help create the corridor, not block it.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "vytvoriť záchranársku uličku až po prejdení vozidla s právom prednostnej jazdy.",
+          "reason": "The corridor must be created when the qualifying queue forms, before an emergency vehicle needs it.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "zastaviť vozidlo v pravom pruhu a zapnúť výstražné svetlá.",
+          "reason": "Stopping in the right lane and using hazard lights does not itself create the corridor.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "vytvoriť záchranársku uličku medzi pravým okrajom vozovky a pravým pruhom.",
+          "reason": "The stated corridor lies between lanes, not beyond the right lane.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced or checked the previously ambiguous alternatives."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1159",
+      "topic": 1,
+      "question": "Vodič nesmie predchádzať, ak",
+      "answer": "by pri predchádzaní svojou výrazne nižšou rýchlosťou obmedzil za ním idúce vozidlo, ktoré začalo úkon predchádzania skôr.",
+      "image": null,
+      "pdf_matches": [
+        "01-160"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "na to v obci neupozornil vodiča predchádzaného vozidla zvukovým výstražným znamením.",
+        "pred ním jazdí zvláštne motorové vozidlo."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "by sa nemohol bezpečne zaradiť pred vozidlo alebo pred vozidlá, ktoré chce predísť.",
+        "nemá pred sebou rozhľad na takú vzdialenosť, ktorá je potrebná na bezpečné predchádzanie."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1159",
+      "distractors": [
+        {
+          "text": "na to v obci neupozornil vodiča predchádzaného vozidla zvukovým výstražným znamením.",
+          "reason": "A horn is not automatically required in town for a pass.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "pred ním jazdí zvláštne motorové vozidlo.",
+          "reason": "A special vehicle ahead does not by itself ban overtaking.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "by pri predchádzaní nikoho neohrozil ani neobmedzil.",
+          "reason": "A safe pass without danger or restriction is not banned by this condition.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "by išiel za pomalším vozidlom na prehľadnej a voľnej ceste.",
+          "reason": "A slow vehicle ahead on a clear road is not itself the stated prohibition.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced or checked the previously ambiguous alternatives."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1059",
+      "topic": 1,
+      "question": "Vodič smie motorové vozidlo použiť len na cestách; to neplatí, ak sa motorové vozidlo v súlade s osobitnými predpismi použije",
+      "answer": "na prepravu do obytného alebo rekrečného zariadenia.",
+      "image": null,
+      "pdf_matches": [
+        "01-060"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "so súhlasom prevádzkovateľa vozidla.",
+        "so súhlasom spolujazdca."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1059",
+      "distractors": [
+        {
+          "text": "so súhlasom prevádzkovateľa vozidla.",
+          "reason": "The operator’s consent alone is not the specified off-road exception.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "so súhlasom spolujazdca.",
+          "reason": "Passenger consent alone is not the specified exception.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "mimo cesty len preto, že ide o terénne vozidlo.",
+          "reason": "Off-road vehicle design alone does not establish the exception.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na prepravu do obytného zariadenia bez súladu s osobitnými predpismi.",
+          "reason": "The stated exception requires compliance with special regulations.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a correct, duplicated or ambiguous alternative."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "pdf-09-133",
+      "topic": 9,
+      "question": "Čo môže byť následkom nesprávneho zapojenia jazdnej súpravy z hľadiska ABS?",
+      "answer": "Pri brzdení môže dôjsť, k zalomeniu jazdnej súpravy.",
+      "image": null,
+      "pdf_matches": [
+        "09-133"
+      ],
+      "kind": "pdf",
+      "groups": [
+        "CE",
+        "DE"
+      ],
+      "existing_wrong": [],
+      "need": 4,
+      "version_note": "",
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "pdf-09-133",
+      "distractors": [
+        {
+          "text": "Pri brzdení sa automaticky zmení smer otáčania kolies prívesu.",
+          "reason": "An incorrect ABS connection does not reverse wheel rotation.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "Pri brzdení vždy dôjde k prasknutiu vzduchových hadíc.",
+          "reason": "Incorrect ABS connection does not invariably rupture air hoses.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "Porucha spôsobí automatické vypnutie prevádzkovej brzdy.",
+          "reason": "Incorrect ABS connection does not automatically switch off the entire service brake.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "Nesprávne zapojenie nemôže mať vplyv na jazdné vlastnosti.",
+          "reason": "An incorrectly connected ABS can contribute to instability or jackknifing.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [],
+      "image_inspected": false
+    },
+    "file": "part5"
+  },
+  {
+    "input": {
+      "id": "1042",
+      "topic": 1,
+      "question": "Vodič nesmie požiť alkohol ani inú návykovú látku",
+      "answer": "počas vedenia vozidla.",
+      "image": null,
+      "pdf_matches": [
+        "01-043"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "len počas vedenia motocykla a vozidla, ktorého najväčšia celková hmotnosť presahuje 3500 kg.",
+        "najmenej 12 hodín po skončení vedenia vozidla."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1042",
+      "distractors": [
+        {
+          "text": "len počas vedenia motocykla a vozidla, ktorého najväčšia celková hmotnosť presahuje 3500 kg.",
+          "reason": "The source prohibition is not limited to motorcycles or heavy vehicles.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "najmenej 12 hodín po skončení vedenia vozidla.",
+          "reason": "The source prohibits consumption during driving, not for 12 hours afterwards.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "pred začatím jazdy, ale nie počas vedenia vozidla.",
+          "reason": "Excluding the period of driving contradicts the prohibition.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "počas vedenia vozidla len mimo obce.",
+          "reason": "The prohibition during driving is not confined to roads outside municipalities.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a true, incomplete or ambiguous alternative."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1053",
+      "topic": 1,
+      "question": "Vodič nesmie",
+      "answer": "znížiť náhle rýchlosť jazdy alebo náhle zastaviť, ak to nevyžaduje bezpečnosť cestnej premávky.",
+      "image": null,
+      "pdf_matches": [
+        "01-054"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "zastaviť vpravo v smere jazdy rovnobežne s okrajom cesty, čo najbližšie k okraju cesty.",
+        "znížiť rýchlosť jazdy za žiadnych okolností."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "ohroziť chodcov na chodníku, cyklistov na cestičke pre cyklistov, chodcov a cyklistov pri odbočovaní, pri vchádzaní na cestu a pri otáčaní alebo pri cúvaní.",
+        "používať hanlivé gestá voči ostatným účastníkom cestnej premávky.",
+        "poškodzovať životné prostredie, najmä jazdou po verejnej zeleni alebo cestnej zeleni.",
+        "prekážať v jazde rýchlejšie idúcim vozidlám a obmedzovať plynulosť cestnej premávky.",
+        "viesť vozidlo po požití lieku v čase, keď liek môže znížiť jeho schopnosť viesť vozidlo.",
+        "vyhadzovať z vozidla predmety a obťažovať ostatných účastníkov cestnej premávky ani iné osoby rozstrekovaním kaluží a blata."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1053",
+      "distractors": [
+        {
+          "text": "zastaviť vpravo v smere jazdy rovnobežne s okrajom cesty, čo najbližšie k okraju cesty.",
+          "reason": "Stopping correctly at the right edge is not categorically prohibited.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "znížiť rýchlosť jazdy za žiadnych okolností.",
+          "reason": "A driver may have to slow for traffic safety.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "znížiť rýchlosť ani vtedy, keď vodič za ním nedodržiava odstup.",
+          "reason": "A close following vehicle does not prohibit all slowing.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "znížiť rýchlosť pri približovaní sa ku každej križovatke.",
+          "reason": "A junction may require slowing for safety.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a true, incomplete or ambiguous alternative."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1180",
+      "topic": 1,
+      "question": "Vodič pri otáčaní nesmie",
+      "answer": "ohroziť vodiča idúceho za ním.",
+      "image": null,
+      "pdf_matches": [
+        "01-181"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "dávať znamenie o zmene smeru jazdy.",
+        "dávať znamenie o zmene smeru jazdy, ak odbočuje na miesto mimo cesty."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1180",
+      "distractors": [
+        {
+          "text": "dávať znamenie o zmene smeru jazdy.",
+          "reason": "A signal is required for a change of direction.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "dávať znamenie o zmene smeru jazdy, ak odbočuje na miesto mimo cesty.",
+          "reason": "Turning off a road does not eliminate the signal duty.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "znížiť rýchlosť pred otáčaním, ani keď to vyžaduje bezpečnosť.",
+          "reason": "Safety may require reducing speed.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "použiť križovatku na otáčanie za každých okolností.",
+          "reason": "A suitable intersection can permit a U-turn.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a duplicate, malformed or potentially correct option."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "2129",
+      "topic": 8,
+      "question": "Prevádzkovateľ vozidla nesmie v cestnej premávke prevádzkovať vozidlo, ktoré",
+      "answer": "sa nezhoduje so schváleným typom alebo na ktorom boli vykonané neoprávnené zásahy do vozidla, systému, komponentu alebo samostatnej technickej jednotky, alebo ktoré je dodatočne vybavené neschváleným systémom, komponentom alebo samostatnou technickou jednotkou.",
+      "image": null,
+      "pdf_matches": [
+        "08-039"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "má dodatočne namontované schválené svetelné zariadenia narúšajúce výhľad z miesta spolujazdca.",
+        "nemá aspoň kolesá prednej nápravy vybavené účinnými krytmi (blatníkmi, podbehmi)."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "nemá identifikačné číslo vozidla VIN zhodné s identifikačným číslom vozidla VIN uvedeným v dokladoch vozidla, ak bolo také číslo vozidlu pridelené."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "2129",
+      "distractors": [
+        {
+          "text": "je vybavené riadne schváleným a správne namontovaným rádiom.",
+          "reason": "A properly approved radio alone is not an unauthorized modification.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "má nový a riadne schválený originálny diel bez zmeny schváleného typu.",
+          "reason": "An approved replacement part alone does not establish unauthorized modification.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "má doplnok schválený výrobcom a zhoduje sa so schváleným typom.",
+          "reason": "An approved accessory matching the approved type is not an unauthorized modification.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "bol na ňom vykonaný riadne schválený zásah.",
+          "reason": "A properly approved modification is not itself unauthorized.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Repaired a true, incomplete, or ambiguous alternative."
+      ],
+      "image_inspected": false
+    },
+    "file": "part4b"
+  },
+  {
+    "input": {
+      "id": "1071",
+      "topic": 1,
+      "question": "Prevádzkovateľ vozidla nesmie zveriť vedenie vozidla osobe, ktorá",
+      "answer": "nespĺňa podmienky na jeho vedenie ustanovené zákonom o cestnej premávke alebo osobitným predpisom.",
+      "image": null,
+      "pdf_matches": [
+        "01-072"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "nemá najmenej dvojročnú prax vo vedení motorových vozidiel.",
+        "je mladšia ako 25 rokov, aj keď spĺňa ustanovené podmienky."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1071",
+      "distractors": [
+        {
+          "text": "nemá najmenej dvojročnú prax vo vedení motorových vozidiel.",
+          "reason": "The rule does not impose a universal two-year driving experience requirement.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "je mladšia ako 25 rokov, aj keď spĺňa ustanovené podmienky.",
+          "reason": "A person under 25 who meets the legal conditions is not automatically barred.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "nemá pri sebe doklad totožnosti.",
+          "reason": "The specified criterion is satisfying legal driving conditions, not carrying identity paperwork alone.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "nemá dostatočné skúsenosti s konkrétnym typom vozidla.",
+          "reason": "Experience with one specific model is not itself the legal eligibility criterion.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1196",
+      "topic": 1,
+      "question": "Vodič sa nesmie otáčať",
+      "answer": "na jednosmernej ceste.",
+      "image": null,
+      "pdf_matches": [
+        "01-197"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "na ceste 1. triedy.",
+        "na žiadnej križovatke."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1196",
+      "distractors": [
+        {
+          "text": "na ceste 1. triedy.",
+          "reason": "The source prohibition is not a blanket ban on every first-class road.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na žiadnej križovatke.",
+          "reason": "A U-turn is not prohibited at every junction without exception.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na obojsmernej ceste.",
+          "reason": "A two-way road is not universally subject to this one-way-road ban.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na každom parkovisku bez ohľadu na jeho usporiadanie.",
+          "reason": "A parking area is not categorically covered by the one-way-road rule.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a duplicate, malformed or potentially correct option."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1155",
+      "topic": 1,
+      "question": "Vodič nesmie predchádzať...",
+      "answer": "po krajnici; to neplatí pri predchádzaní  vozidla vpravo, ktoré mení smer jazdy vľavo a ak už nie je pochybnosť o ďalšom smere jeho jazdy.",
+      "image": null,
+      "pdf_matches": [
+        "01-156"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "vpravo a to za žiadnych okolností.",
+        "v úseku 300 m pred križovatkou."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "cez pripájací alebo odbočovací jazdný pruh; to neplatí pri predchádzaní vozidla vpravo, ktoré mení smer jazdy vľavo a ak už nie je pochybnosť o ďalšom smere jeho jazdy.",
+        "na priechode pre chodcov, priechode pre cyklistov a bezprostredne pred nimi.",
+        "pri jazde cez križovatku a v takej vzdialenosti pred križovatkou, ktorá nie je dostatočná na bezpečné dokončenie predchádzania pred úrovňou križovatky; to neplatí pri predchádzaní motocykla bez postranného vozíka alebo nemotorového vozidla.",
+        "pri jazde cez železničné priecestie."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1155",
+      "distractors": [
+        {
+          "text": "vpravo a to za žiadnych okolností.",
+          "reason": "Right-side passing is allowed in the specified left-turn situation.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "v úseku 300 m pred križovatkou.",
+          "reason": "The source does not impose a general 300 m intersection prohibition.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "po ľavom jazdnom pruhu; výnimka platí pre predchádzanie sprava.",
+          "reason": "The left lane is normally used for passing where permitted.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na ceste, ktorá má v danom smere viac jazdných pruhov.",
+          "reason": "Multiple lanes alone do not categorically prohibit overtaking.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a duplicate, malformed, or potentially correct option."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1149",
+      "topic": 1,
+      "question": "Vodič predchádzaného vozidla nesmie",
+      "answer": "zvyšovať rýchlosť jazdy ani inak brániť predchádzaniu.",
+      "image": null,
+      "pdf_matches": [
+        "01-150"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "znižovať rýchlosť jazdy.",
+        "by bol pritom nútený prejsť do protismeru."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1149",
+      "distractors": [
+        {
+          "text": "znižovať rýchlosť jazdy.",
+          "reason": "The passed driver may reduce speed appropriately.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "znížiť rýchlosť ani vtedy, keď to vyžaduje bezpečnosť premávky.",
+          "reason": "A safety-related reduction in speed may be necessary.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "znížiť rýchlosť, aby umožnil bezpečné predchádzanie.",
+          "reason": "A safe speed reduction can facilitate the pass.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "zastaviť na krajnici, keď ho predchádza iné vozidlo.",
+          "reason": "A safe stop is not categorically prohibited merely because another driver passes.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a duplicate, malformed, or potentially correct option."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "2344",
+      "topic": 10,
+      "question": "Uzávierka diferenciálu sa nesmie používať",
+      "answer": "pri jazde po vozovke s dobrou priľnavosťou pneumatík k vozovke a v zákrutách.",
+      "image": null,
+      "pdf_matches": [
+        "10-037"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "v teréne.",
+        "na vozovke s rozdielnou adhéziou."
+      ],
+      "groups": [
+        "B",
+        "BE",
+        "C",
+        "CE",
+        "D",
+        "DE",
+        "T"
+      ],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "2344",
+      "distractors": [
+        {
+          "text": "v teréne.",
+          "reason": "Low-grip terrain can be an appropriate situation for a differential lock.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na vozovke s rozdielnou adhéziou.",
+          "reason": "A differential lock can aid traction when driven wheels have unequal grip.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "pri rozjazde na klzkom podklade s preklzujúcim kolesom",
+          "reason": "Low traction during starting can justify using the lock.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na nespevnenom povrchu s nízkou priľnavosťou pri jazde priamo",
+          "reason": "Low-grip straight driving is a typical use, unlike high-grip turns.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [],
+      "image_inspected": false
+    },
+    "file": "part5"
+  },
+  {
+    "input": {
+      "id": "1031",
+      "topic": 1,
+      "question": "Účastníkovi cestnej premávky je zakázané používať",
+      "answer": "technické prostriedky a zariadenia, ktorých činnosť umožňuje odhalenie alebo ovplyvňovanie funkcií technických prostriedkov používaných pri plnení úloh na úseku výkonu dohľadu nad bezpečnosťou a plynulosťou cestnej premávky alebo ich umiestnenie vo vozidle spôsobom, ktorý umožňuje ich použitie.",
+      "image": null,
+      "pdf_matches": [
+        "01-032"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "zvukové výstražné znamenia.",
+        "zimné pneumatiky v období od 15. novembra do 31. marca."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1031",
+      "distractors": [
+        {
+          "text": "zvukové výstražné znamenia.",
+          "reason": "Sound warnings have lawful uses and are not prohibited categorically.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "zimné pneumatiky v období od 15. novembra do 31. marca.",
+          "reason": "Winter tires are not prohibited during this period.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "zariadenia, ktoré upozorňujú na prekročenie vlastnej rýchlosti vozidla.",
+          "reason": "A personal speed alert does not itself detect or interfere with enforcement equipment.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "technické prostriedky umožňujúce vodičovi zistiť polohu najbližšieho parkoviska.",
+          "reason": "Finding a parking location does not detect or interfere with enforcement equipment.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1045",
+      "topic": 1,
+      "question": "Vodič nesmie",
+      "answer": "viesť vozidlo po požití lieku v čase, keď liek môže znížiť jeho schopnosť viesť vozidlo.",
+      "image": null,
+      "pdf_matches": [
+        "01-046"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "viesť vozidlo po miestnych komunikáciách v čase od 1.00 hod. do 5.00 hod.",
+        "viesť vozidlo po požití lieku v čase, keď liek môže znížiť jeho schopnosť viesť vozidlo; to neplatí, ak sa vo vozidle nachádza spolujazdec."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "ohroziť chodcov na chodníku, cyklistov na cestičke pre cyklistov, chodcov a cyklistov pri odbočovaní, pri vchádzaní na cestu a pri otáčaní alebo pri cúvaní.",
+        "používať hanlivé gestá voči ostatným účastníkom cestnej premávky.",
+        "poškodzovať životné prostredie, najmä jazdou po verejnej zeleni alebo cestnej zeleni.",
+        "prekážať v jazde rýchlejšie idúcim vozidlám a obmedzovať plynulosť cestnej premávky.",
+        "vyhadzovať z vozidla predmety a obťažovať ostatných účastníkov cestnej premávky ani iné osoby rozstrekovaním kaluží a blata.",
+        "znížiť náhle rýchlosť jazdy alebo náhle zastaviť, ak to nevyžaduje bezpečnosť cestnej premávky."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1045",
+      "distractors": [
+        {
+          "text": "viesť vozidlo po miestnych komunikáciách v čase od 1.00 hod. do 5.00 hod.",
+          "reason": "The source does not prohibit all local-road driving from 1 to 5 a.m.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "viesť vozidlo po požití lieku v čase, keď liek môže znížiť jeho schopnosť viesť vozidlo; to neplatí, ak sa vo vozidle nachádza spolujazdec.",
+          "reason": "A passenger does not remove the prohibition when a medicine can impair driving.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "viesť vozidlo po užití akéhokoľvek lieku predpísaného lekárom, bez ohľadu na jeho účinok.",
+          "reason": "Prescription alone does not prove impairment.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "viesť vozidlo po užití akéhokoľvek lieku len počas noci.",
+          "reason": "The prohibition depends on potential impairment rather than time of day.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a true, incomplete or ambiguous alternative."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "2210",
+      "topic": 9,
+      "question": "Pri jazde na snehu alebo ľade vodič nesmie",
+      "answer": "prudko brzdiť, prudko akcelerovať a prudko točiť volantom",
+      "image": null,
+      "pdf_matches": [
+        "09-061"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "prudko točiť volantom, ale musí brzdiť a akcelerovať intenzívne",
+        "prudko brzdiť, prudko akcelerovať, volantom má však točiť čo najrýchlejšie"
+      ],
+      "groups": [
+        "B",
+        "BE",
+        "C",
+        "CE",
+        "D",
+        "DE"
+      ],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "2210",
+      "distractors": [
+        {
+          "text": "prudko točiť volantom, ale musí brzdiť a akcelerovať intenzívne",
+          "reason": "Intense braking and acceleration on ice can cause a skid.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "prudko brzdiť, prudko akcelerovať, volantom má však točiť čo najrýchlejšie",
+          "reason": "Fast steering movements can also trigger a skid.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "jazdiť plynulo a predvídavo bez prudkých zmien smeru",
+          "reason": "Smooth, anticipatory driving is appropriate on ice.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "citlivo ovládať plyn a volant",
+          "reason": "Gentle accelerator and steering inputs reduce skid risk.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [],
+      "image_inspected": false
+    },
+    "file": "part5"
+  },
+  {
+    "input": {
+      "id": "pdf-10-075",
+      "topic": 10,
+      "question": "Opotrebovanie hĺbky dezénových drážok pneumatiky motocykla, nesmie klesnúť pod hranicu",
+      "answer": "1,6 mm a u kategórii motocyklov L1e (moped, malý motocykel) 1 mm.",
+      "image": null,
+      "pdf_matches": [
+        "10-075"
+      ],
+      "kind": "pdf",
+      "groups": [
+        "A"
+      ],
+      "existing_wrong": [],
+      "need": 4,
+      "version_note": "",
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "pdf-10-075",
+      "distractors": [
+        {
+          "text": "2,5 mm pre všetky kategórie motocyklov.",
+          "reason": "The source key specifies 1.6 mm generally and 1 mm for L1e.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "1,6 mm vrátane všetkých mopedov L1e.",
+          "reason": "The keyed L1e threshold is 1 mm, not 1.6 mm.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "1 mm pre všetky motocykle bez výnimky.",
+          "reason": "The keyed general motorcycle threshold is 1.6 mm.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "3 mm pre motocykle a 2 mm pre L1e.",
+          "reason": "Neither value matches the source’s specified thresholds.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [],
+      "image_inspected": false
+    },
+    "file": "part5"
+  },
+  {
+    "input": {
+      "id": "1158",
+      "topic": 1,
+      "question": "Vodič nesmie predchádzať",
+      "answer": "pri jazde cez železničné priecestie.",
+      "image": null,
+      "pdf_matches": [
+        "01-159"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "pri jazde cez križovatku motocykel bez postranného vozíka alebo nemotorové vozidlo.",
+        "na moste."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "cez pripájací alebo odbočovací jazdný pruh; to neplatí pri predchádzaní vozidla vpravo, ktoré mení smer jazdy vľavo a ak už nie je pochybnosť o ďalšom smere jeho jazdy.",
+        "na priechode pre chodcov, priechode pre cyklistov a bezprostredne pred nimi.",
+        "po krajnici; to neplatí pri predchádzaní  vozidla vpravo, ktoré mení smer jazdy vľavo a ak už nie je pochybnosť o ďalšom smere jeho jazdy.",
+        "pri jazde cez križovatku a v takej vzdialenosti pred križovatkou, ktorá nie je dostatočná na bezpečné dokončenie predchádzania pred úrovňou križovatky; to neplatí pri predchádzaní motocykla bez postranného vozíka alebo nemotorového vozidla."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1158",
+      "distractors": [
+        {
+          "text": "pri jazde cez križovatku motocykel bez postranného vozíka alebo nemotorové vozidlo.",
+          "reason": "The source choice identifies a junction case distinct from a railway crossing.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na moste.",
+          "reason": "A bridge is not categorically an overtaking ban in the source.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na prehľadnej ceste s viacerými jazdnými pruhmi v jednom smere.",
+          "reason": "A clear multi-lane road is not itself a categorical overtaking ban.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na každom rovnom úseku cesty mimo obce.",
+          "reason": "A straight road outside town is not itself a categorical ban.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced or checked the previously ambiguous alternatives."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1190",
+      "topic": 1,
+      "question": "Vodič sa nesmie otáčať a nesmie cúvať",
+      "answer": "na železničnom priecestí a v jeho tesnej blízkosti.",
+      "image": null,
+      "pdf_matches": [
+        "01-191"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "v obytnej zóne.",
+        "na železničnom priecestí a vo vzdialenosti 500 m pred ním."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "na križovatke s riadenou premávkou; otáčať sa smie, ak to dovoľuje dopravná značka alebo dopravné zariadenie."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1190",
+      "distractors": [
+        {
+          "text": "v obytnej zóne.",
+          "reason": "A residential zone is not the categorical source prohibition.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na železničnom priecestí, ale v jeho tesnej blízkosti to dovolené je.",
+          "reason": "The prohibition extends to the immediate vicinity of the crossing.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na každej ceste v obci bez ohľadu na jej usporiadanie.",
+          "reason": "A road in town is not categorically subject to this railway-crossing rule.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na železničnom priecestí, otáčať sa však smie v jeho blízkosti.",
+          "reason": "The source prohibits both manoeuvres in the immediate vicinity too.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced or checked the previously ambiguous alternatives."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1048",
+      "topic": 1,
+      "question": "Vodič nesmie odovzdať vedenie vozidla osobe,",
+      "answer": "ktorej schopnosť viesť vozidlo je inak znížená, najmä úrazom, chorobou, nevoľnosťou alebo únavou.",
+      "image": null,
+      "pdf_matches": [
+        "01-049"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "ktorá nemá najmenej dvojročnú prax vo vedení takéhoto vozidla.",
+        "ktorá spĺňa podmienky ustanovené zákonom o cestnej premávke, je však mladšia ako 20 rokov."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1048",
+      "distractors": [
+        {
+          "text": "ktorá nemá najmenej dvojročnú prax vo vedení takéhoto vozidla.",
+          "reason": "There is no universal two-year experience condition in this rule.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "ktorá spĺňa podmienky ustanovené zákonom o cestnej premávke, je však mladšia ako 20 rokov.",
+          "reason": "A qualified person is not categorically excluded merely for being under 20.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "spĺňa všetky zákonné podmienky a má vodičské oprávnenie krátko.",
+          "reason": "Having recently qualified alone does not establish impaired ability.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "nepozná trasu jazdy a nemá zapnutú navigáciu.",
+          "reason": "A person can be capable of driving without knowing the route or using navigation.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced a true, incomplete or ambiguous alternative."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1160",
+      "topic": 1,
+      "question": "Vodič nesmie predchádzať",
+      "answer": "na priechode pre chodcov, priechode pre cyklistov a bezprostredne pred nimi.",
+      "image": null,
+      "pdf_matches": [
+        "01-161"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "vpravo za žiadnych okolností.",
+        "ak by pritom musel podstatne zvýšiť rýchlosť jazdy."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [
+        "cez pripájací alebo odbočovací jazdný pruh; to neplatí pri predchádzaní vozidla vpravo, ktoré mení smer jazdy vľavo a ak už nie je pochybnosť o ďalšom smere jeho jazdy.",
+        "po krajnici; to neplatí pri predchádzaní  vozidla vpravo, ktoré mení smer jazdy vľavo a ak už nie je pochybnosť o ďalšom smere jeho jazdy.",
+        "pri jazde cez križovatku a v takej vzdialenosti pred križovatkou, ktorá nie je dostatočná na bezpečné dokončenie predchádzania pred úrovňou križovatky; to neplatí pri predchádzaní motocykla bez postranného vozíka alebo nemotorového vozidla.",
+        "pri jazde cez železničné priecestie."
+      ],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1160",
+      "distractors": [
+        {
+          "text": "vpravo za žiadnych okolností.",
+          "reason": "Right-side overtaking has specified exceptions.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "ak by pritom musel podstatne zvýšiť rýchlosť jazdy.",
+          "reason": "A lawful pass may require increasing speed.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na priechode pre chodcov iba vtedy, keď sa na ňom nachádza chodec.",
+          "reason": "The prohibition is not conditioned on a pedestrian being present.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "na diaľnici vždy, aj keď sú vyznačené viaceré jazdné pruhy.",
+          "reason": "A motorway is not a categorical ban on passing.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced or checked the previously ambiguous alternatives."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1147",
+      "topic": 1,
+      "question": "Vodič nesmie pri predchádzaní ohroziť ani obmedziť vodičov vozidiel, pred ktoré sa po predídení zaraďuje; pritom je povinný",
+      "answer": "dávať znamenie o zmene smeru jazdy.",
+      "image": null,
+      "pdf_matches": [
+        "01-148"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "nedávať znamenie o zmene smeru jazdy za zníženej viditeľnosti.",
+        "v obci dávať zvukové výstražné znamenie na upozornenie vodiča predchádzaného vozidla."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1147",
+      "distractors": [
+        {
+          "text": "nedávať znamenie o zmene smeru jazdy za zníženej viditeľnosti.",
+          "reason": "Poor visibility does not waive the direction-signal duty.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "v obci dávať zvukové výstražné znamenie na upozornenie vodiča predchádzaného vozidla.",
+          "reason": "A horn is not required for every pass in town.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "zvýšiť rýchlosť jazdy po zaradení do pruhu.",
+          "reason": "Increasing speed after merging is not the stated obligation.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "dávať znamenie až po zaradení pred predchádzané vozidlo.",
+          "reason": "The signal must communicate the manoeuvre in time, not only after merging.",
+          "origin": "ai_luna",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [],
+      "image_inspected": false
+    },
+    "file": "part1"
+  },
+  {
+    "input": {
+      "id": "1203",
+      "topic": 1,
+      "question": "Pri zastavení musí zostať voľný aspoň jeden jazdný pruh široký najmenej",
+      "answer": "3 m pre oba smery jazdy.",
+      "image": null,
+      "pdf_matches": [
+        "01-204"
+      ],
+      "kind": "official",
+      "existing_wrong": [
+        "3 m pre každý smer jazdy.",
+        "2 m."
+      ],
+      "groups": [],
+      "need": 2,
+      "other_valid_completions": [],
+      "image_absolute": null
+    },
+    "review": {
+      "id": "1203",
+      "distractors": [
+        {
+          "text": "presne 6 m pre každý smer jazdy bez ohľadu na okolnosti.",
+          "reason": "The keyed requirement is at least one 3 m lane for both directions.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "2 m.",
+          "reason": "The stated minimum lane width is 3 m, not 2 m.",
+          "origin": "official",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "len 2,8 m pre oba smery jazdy.",
+          "reason": "The keyed minimum width is 3 m.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        },
+        {
+          "text": "2,5 m pre oba smery jazdy.",
+          "reason": "The stated minimum lane width is 3 m.",
+          "origin": "ai_terra_revision",
+          "review_status": "reviewed"
+        }
+      ],
+      "review_status": "reviewed",
+      "review_notes": [
+        "Replaced or checked the previously ambiguous alternatives."
+      ],
+      "image_inspected": false
+    },
+    "file": "part1"
+  }
+]

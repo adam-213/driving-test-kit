@@ -1,0 +1,84 @@
+{
+  "checked_image_files": [
+    "01.png",
+    "02.png",
+    "03.png",
+    "05.png",
+    "06.png",
+    "13.png",
+    "14.png",
+    "16.png",
+    "18.png",
+    "19.png",
+    "23.png",
+    "25.png"
+  ],
+  "resolutions": [
+    {
+      "id": "1814",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    },
+    {
+      "id": "1815",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    },
+    {
+      "id": "1818",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    },
+    {
+      "id": "1821",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    },
+    {
+      "id": "1823",
+      "status": "repaired",
+      "detail": "Replaced ambiguous bare sequential alternatives with false explicit yield obligations; voluntary waiting remains possible."
+    },
+    {
+      "id": "1827",
+      "status": "repaired",
+      "detail": "Replaced ambiguous bare sequential alternatives with false explicit yield obligations; voluntary waiting remains possible."
+    },
+    {
+      "id": "1829",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    },
+    {
+      "id": "1830",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    },
+    {
+      "id": "1833",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    },
+    {
+      "id": "1837",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    },
+    {
+      "id": "1839",
+      "status": "repaired",
+      "detail": "Replaced ambiguous bare sequential alternatives with false explicit yield obligations; voluntary waiting remains possible."
+    },
+    {
+      "id": "1847",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    },
+    {
+      "id": "1851",
+      "status": "repaired",
+      "detail": "Corrected diagram-specific rationale or awkward wording in review file."
+    }
+  ],
+  "unresolved_audit_findings": []
+}

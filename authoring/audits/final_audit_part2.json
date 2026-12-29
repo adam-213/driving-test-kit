@@ -1,0 +1,108 @@
+{
+  "scope": "First 143 source rows, selected by requested stem patterns",
+  "checked_ids": [
+    "pdf-01-034",
+    "pdf-01-047",
+    "pdf-01-050",
+    "pdf-01-052",
+    "pdf-01-058",
+    "pdf-01-075",
+    "pdf-01-079",
+    "pdf-01-086",
+    "pdf-01-089",
+    "pdf-01-151",
+    "pdf-01-152",
+    "pdf-01-155",
+    "pdf-01-157",
+    "pdf-01-158",
+    "pdf-01-175",
+    "pdf-01-176",
+    "pdf-01-180",
+    "pdf-01-187",
+    "pdf-01-188",
+    "pdf-01-203",
+    "pdf-01-207",
+    "pdf-01-222",
+    "pdf-01-223",
+    "pdf-01-224",
+    "pdf-01-225",
+    "pdf-01-237",
+    "pdf-01-238",
+    "pdf-01-242",
+    "pdf-01-243",
+    "pdf-01-255"
+  ],
+  "image_inspected_ids": [
+    "pdf-01-176"
+  ],
+  "repairs": {
+    "pdf-01-086": [
+      {
+        "before": "počet prepravovaných osôb menší ako počet miest na sedenie.",
+        "after": "počet prepravovaných osôb rovný počtu miest na sedenie uvedenému v osvedčení.",
+        "reason": "The stated restriction does not prohibit carrying exactly the certified seating capacity."
+      },
+      {
+        "before": "počet osôb určený vodičom bez ohľadu na osvedčenie o evidencii.",
+        "after": "počet prepravovaných osôb vrátane stojacich v rámci počtu miest na sedenie a povolených miest na státie uvedených v osvedčení.",
+        "reason": "The source explicitly allows certified standing places in addition to seats."
+      }
+    ],
+    "pdf-01-157": [
+      {
+        "before": "musí zastaviť, kým chodec opustí krajnicu.",
+        "after": "musí vždy zastaviť, aj keď chodca na krajnici neohrozí ani neobmedzí.",
+        "reason": "The rule prohibits endangering or restricting specified users; it does not require an unconditional stop."
+      }
+    ],
+    "pdf-01-175": [
+      {
+        "before": "dovoľuje pokračovať za križovatkou, keď sa presvedčí o bezpečnosti prejazdu.",
+        "after": "dovoľuje plynulo opustiť križovatku, avšak vodič by musel bezdôvodne zastaviť pred ďalšou križovatkou.",
+        "reason": "A possible stop beyond the junction does not alone establish that the vehicle must stop within it."
+      }
+    ],
+    "pdf-01-180": [
+      {
+        "before": "vždy do protismerného jazdného pruhu, bez ohľadu na ostatnú premávku.",
+        "after": "vždy na chodníku vľavo od vozovky, bez ohľadu na premávku.",
+        "reason": "The positioning rule concerns the carriageway for the driver’s direction, not a pavement."
+      }
+    ],
+    "pdf-01-207": [
+      {
+        "before": "umiestniť vozidlo vždy naprieč dvoma parkovacími miestami.",
+        "after": "ponechať vozidlo tak, aby zakrývalo výjazd z každého susedného parkovacieho miesta.",
+        "reason": "The driver must not prevent other drivers from leaving their parking spaces."
+      }
+    ],
+    "pdf-01-237": [
+      {
+        "before": "na vyhradenom pruhu aj pre vozidlo, pre ktoré je tento pruh určený, bez akejkoľvek výnimky.",
+        "after": "na vyhradenom jazdnom pruhu len v prípade, že sa na ňom práve nachádza vozidlo verejnej dopravy.",
+        "reason": "The prohibition does not depend on a public transport vehicle being present."
+      }
+    ],
+    "pdf-01-203": [
+      {
+        "before": "2 m pre každý smer jazdy.",
+        "after": "2 m pre každý smer jazdy, pričom dvojmetrový pruh postačuje ako zákonné minimum.",
+        "reason": "The statutory minimum is 3 m per direction; a 2 m lane does not meet it."
+      }
+    ],
+    "pdf-01-225": [
+      {
+        "before": "3 m pred ním.",
+        "after": "3 m pred ním, pričom tri metre sú zákonom ustanovenou hranicou.",
+        "reason": "The source boundary is less than 5 m before the crossing, not 3 m."
+      }
+    ],
+    "pdf-01-079": [
+      {
+        "before": "osobu s telesnou výškou menšou ako 160 cm.",
+        "after": "každú osobu s telesnou výškou menšou ako 160 cm bez ďalších podmienok.",
+        "reason": "The keyed exception is below 150 cm and has a restraint-related qualification."
+      }
+    ]
+  }
+}

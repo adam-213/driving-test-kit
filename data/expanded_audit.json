@@ -1,0 +1,26 @@
+{
+  "revision": 5,
+  "created": "2026-11-07",
+  "question_count": 1427,
+  "pdf_row_count": 1416,
+  "official_question_count": 956,
+  "added_pdf_questions": 471,
+  "distractor_count": 5704,
+  "quiz_ready_count": 1421,
+  "image_questions_reviewed": 350,
+  "distractor_origins": {
+    "official": 1753,
+    "ai_luna": 2392,
+    "ai_terra_revision": 1508,
+    "ai_codex_revision": 51
+  },
+  "needs_review_count": 6,
+  "draft_model": "Luna",
+  "review_model": "Terra",
+  "confirmed_exclusion_count": 6,
+  "pending_user_review_count": 0,
+  "review_method": "Luna drafts, independent Terra review, followed by user acceptance of official keys and Codex review/repair of the 27 reinstatement candidates. This is exam-key practice, not a current-law audit.",
+  "answer_policy": "Correct answers retained from their source snapshot. Official distractors retained unless reviewer documents a concrete defect. Generated distractors labelled per option.",
+  "rotation": "Choose two wrong options from four, or use both when an explicit fixed-two exception is recorded; add the correct answer and shuffle. Rows not ready_for_quiz are excluded.",
+  "pool_note": "Published test variants plus previously unlinked PDF rows; all source PDF rows have an explicit link. These are not one-to-one counts."
+}

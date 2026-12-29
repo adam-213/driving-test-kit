@@ -1,0 +1,147 @@
+{
+  "checked_ids": [
+    "2160",
+    "2167",
+    "2208",
+    "2210",
+    "2299",
+    "pdf-09-058",
+    "pdf-09-128",
+    "pdf-09-129",
+    "pdf-09-130",
+    "pdf-09-131",
+    "pdf-09-132",
+    "pdf-09-133",
+    "pdf-09-134",
+    "pdf-09-135",
+    "pdf-09-136",
+    "pdf-09-137",
+    "2344",
+    "pdf-10-034",
+    "pdf-10-075",
+    "pdf-10-107",
+    "pdf-10-112",
+    "pdf-10-113",
+    "pdf-10-115",
+    "pdf-10-118",
+    "pdf-10-119",
+    "pdf-10-120",
+    "pdf-10-122",
+    "pdf-10-123",
+    "pdf-10-127",
+    "pdf-10-128",
+    "pdf-10-130"
+  ],
+  "checked_count": 31,
+  "images_inspected": [
+    "pdf-10-034"
+  ],
+  "changes": [
+    {
+      "id": "2210",
+      "option": 1,
+      "change": "Replaced a compound containing both prohibited and purportedly mandatory abrupt controls with a safe action."
+    },
+    {
+      "id": "2210",
+      "option": 2,
+      "change": "Replaced a compound containing prohibited manoeuvres with a safe action."
+    },
+    {
+      "id": "2344",
+      "option": 1,
+      "change": "Restricted the broad terrain option to a situation in which use can be appropriate."
+    },
+    {
+      "id": "2344",
+      "option": 2,
+      "change": "Made the unequal-grip example explicitly low-traction and straight ahead."
+    },
+    {
+      "id": "pdf-10-075",
+      "option": 1,
+      "change": "Specified that the numbers are claimed legal minima; a stricter self-imposed threshold alone is not unlawful."
+    },
+    {
+      "id": "pdf-10-075",
+      "option": 2,
+      "change": "Specified that the numbers are claimed legal minima; a stricter self-imposed threshold alone is not unlawful."
+    },
+    {
+      "id": "pdf-10-075",
+      "option": 3,
+      "change": "Specified that the numbers are claimed legal minima; a stricter self-imposed threshold alone is not unlawful."
+    },
+    {
+      "id": "pdf-10-075",
+      "option": 4,
+      "change": "Specified that the numbers are claimed legal minima; a stricter self-imposed threshold alone is not unlawful."
+    },
+    {
+      "id": "pdf-09-131",
+      "option": 1,
+      "change": "Removed a repeated preposition already present in the stem."
+    },
+    {
+      "id": "pdf-09-131",
+      "option": 2,
+      "change": "Removed a repeated preposition already present in the stem."
+    },
+    {
+      "id": "pdf-09-131",
+      "option": 3,
+      "change": "Removed a repeated preposition already present in the stem."
+    },
+    {
+      "id": "pdf-09-131",
+      "option": 4,
+      "change": "Removed a repeated preposition already present in the stem."
+    },
+    {
+      "id": "pdf-09-131",
+      "change": "Flagged unspecified retarder design; the universal engine-speed key may not hold for all systems."
+    },
+    {
+      "id": "2160",
+      "change": "Flagged lack of specified change magnitudes in a greatest-effect comparison."
+    }
+  ],
+  "remaining_concrete_flags": [
+    {
+      "id": "2160",
+      "notes": [
+        "The stem gives no magnitude of changes: centrifugal force also varies with vehicle mass and curve radius, so comparing which alteration has the greatest effect is under-specified."
+      ]
+    },
+    {
+      "id": "pdf-09-131",
+      "notes": [
+        "The stem and key do not specify retarder design: driveline retarders can depend on vehicle or output-shaft speed rather than engine speed, so the key is not universal."
+      ]
+    },
+    {
+      "id": "pdf-09-135",
+      "notes": [
+        "The stem omits vehicle approval, age and other legal conditions; whether four alternatives are lawful cannot be established from the keyed prohibition alone."
+      ]
+    },
+    {
+      "id": "pdf-09-137",
+      "notes": [
+        "A combination does not necessarily have a longer braking distance under every possible braking, load and surface condition."
+      ]
+    },
+    {
+      "id": "pdf-10-122",
+      "notes": [
+        "Whether a blocked filter increases indicated oil pressure depends on the circuit, bypass and measurement location, which the source does not specify."
+      ]
+    },
+    {
+      "id": "pdf-10-123",
+      "notes": [
+        "The key claims high oil level causes high oil pressure; this is not generally reliable without additional engine-specific conditions."
+      ]
+    }
+  ]
+}

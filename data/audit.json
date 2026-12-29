@@ -1,0 +1,104 @@
+{
+  "pdf_questions": 1416,
+  "pdf_image_questions": 335,
+  "official_questions": 956,
+  "official_image_questions": 308,
+  "matches": {
+    "text_exact_normalized": 941,
+    "wording_difference_reviewed": 8,
+    "reference_unconfirmed": 5,
+    "material_difference": 2
+  },
+  "reference_verification": {
+    "text_only_question": 647,
+    "visual_review": 188,
+    "rendered_image_comparison": 116,
+    "unconfirmed_image_correspondence": 5
+  },
+  "confirmed_pdf_rows": 945,
+  "unmatched_pdf_rows": 471,
+  "unmatched_b_rows": 142,
+  "eligible_b": 956,
+  "topics": [
+    {
+      "id": 1,
+      "name": "Pravidlá cestnej premávky",
+      "quota_40": 8,
+      "points": 3,
+      "pdf": 525,
+      "mcq": 334
+    },
+    {
+      "id": 2,
+      "name": "Uplatňovanie pravidiel prednosti v jazde a rýchlostné obmedzenia",
+      "quota_40": 2,
+      "points": 3,
+      "pdf": 75,
+      "mcq": 46
+    },
+    {
+      "id": 3,
+      "name": "Dopravné značky a dopravné zariadenia",
+      "quota_40": 8,
+      "points": 2,
+      "pdf": 188,
+      "mcq": 171
+    },
+    {
+      "id": 4,
+      "name": "Dopravné situácie na križovatkách",
+      "quota_40": 4,
+      "points": 4,
+      "pdf": 80,
+      "mcq": 88
+    },
+    {
+      "id": 5,
+      "name": "Všeobecné pravidlá správania sa v prípade dopravnej nehody",
+      "quota_40": 1,
+      "points": 2,
+      "pdf": 28,
+      "mcq": 28
+    },
+    {
+      "id": 6,
+      "name": "Teória vedenia vozidla",
+      "quota_40": 3,
+      "points": 2,
+      "pdf": 92,
+      "mcq": 61
+    },
+    {
+      "id": 7,
+      "name": "Predpisy týkajúce sa dokladov a organizácia času v doprave",
+      "quota_40": 2,
+      "points": 1,
+      "pdf": 69,
+      "mcq": 30
+    },
+    {
+      "id": 8,
+      "name": "Podmienky prevádzky vozidiel",
+      "quota_40": 2,
+      "points": 1,
+      "pdf": 59,
+      "mcq": 38
+    },
+    {
+      "id": 9,
+      "name": "Zásady bezpečnej jazdy",
+      "quota_40": 8,
+      "points": 3,
+      "pdf": 158,
+      "mcq": 118
+    },
+    {
+      "id": 10,
+      "name": "Konštrukcia vozidiel a ich údržba",
+      "quota_40": 2,
+      "points": 1,
+      "pdf": 142,
+      "mcq": 42
+    }
+  ]
+}

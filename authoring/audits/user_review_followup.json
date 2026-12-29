@@ -1,0 +1,529 @@
+{
+  "scope": "33 formerly flagged questions; 6 confirmed exclusions; 27 source keys accepted, with independent remaining-distractor review.",
+  "reviewed_ids": [
+    "1712",
+    "1972",
+    "1987",
+    "2150",
+    "2152",
+    "2156",
+    "2157",
+    "2159",
+    "2160",
+    "2168",
+    "pdf-06-068",
+    "pdf-06-081",
+    "pdf-06-084",
+    "pdf-06-091",
+    "pdf-07-036",
+    "pdf-08-005",
+    "pdf-08-006",
+    "pdf-09-131",
+    "pdf-09-135",
+    "pdf-09-137",
+    "pdf-10-077",
+    "pdf-10-122",
+    "pdf-10-123",
+    "pdf-10-132",
+    "pdf-10-133",
+    "pdf-10-134",
+    "pdf-10-139"
+  ],
+  "results": [
+    {
+      "id": "1712",
+      "decision": "official_key_accepted",
+      "edits": [],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "1972",
+      "decision": "official_key_accepted",
+      "edits": [],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "1987",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 2,
+          "before": "zahrievaním motora po naštartovaní.",
+          "after": "samotným krátkym zahriatím motora na voľnobehu po každom štarte."
+        },
+        {
+          "position": 4,
+          "before": "dlhým státím na voľnobehu na parkovisku.",
+          "after": "pravidelným prerušovaním regeneračného cyklu vypnutím motora."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-06-068",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 4,
+          "before": "kratšiu, pretože príves pôsobí ako brzda.",
+          "after": "nezávislú od technického stavu bŕzd prípojného vozidla."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-06-081",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 2,
+          "before": "prednú brzdu približne na 20 %.",
+          "after": "prednú a zadnú brzdu vždy rovnakou mierou."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-06-084",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 4,
+          "before": "keď je predná brzda účinnejšia než zadná.",
+          "after": "vždy, keď je predná brzda účinnejšia než zadná, bez ohľadu na priľnavosť vozovky."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-06-091",
+      "decision": "official_key_accepted",
+      "edits": [],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication.",
+        "All distractors falsely assert a rider-operated clutch; Slovak answer sentences made impersonal to fit the question."
+      ]
+    },
+    {
+      "id": "pdf-07-036",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 1,
+          "before": "považuje za denný odpočinok, ak cestuje vlakom.",
+          "after": "automaticky považuje za denný odpočinok pri každej ceste vlakom, aj bez prístupu k lôžku alebo ležadlu."
+        },
+        {
+          "position": 4,
+          "before": "sa považuje za pracovnú prestávku po príchode na miesto.",
+          "after": "považuje za odpočinok vždy, keď cestu organizuje a hradí zamestnávateľ."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-08-005",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 1,
+          "before": "kľúč na matice kolies iba pri kategórii M1, nie N.",
+          "after": "diagnostický prístroj na čítanie pamäte porúch."
+        },
+        {
+          "position": 2,
+          "before": "momentový kľúč s presne kalibrovaným nastavením ako jediný povinný nástroj.",
+          "after": "momentový kľúč s elektronickým záznamom uťahovacieho momentu."
+        },
+        {
+          "position": 3,
+          "before": "osvedčenie o evidencii vozidla.",
+          "after": "náhradný vzduchový filter pre motor."
+        },
+        {
+          "position": 4,
+          "before": "vodičský preukaz náhradného vodiča.",
+          "after": "prístroj na meranie kompresného tlaku vo valcoch motora."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-08-006",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 1,
+          "before": "kľúč na matice kolies iba pre kategóriu N1.",
+          "after": "nabíjačka akumulátora."
+        },
+        {
+          "position": 2,
+          "before": "montážna páka namiesto kľúča na skrutky kolies.",
+          "after": "náhradná súprava brzdových doštičiek."
+        },
+        {
+          "position": 3,
+          "before": "osvedčenie o evidencii vozidla.",
+          "after": "prístroj na nastavenie sklonu svetlometov."
+        },
+        {
+          "position": 4,
+          "before": "vodičský preukaz náhradného vodiča.",
+          "after": "momentový kľúč s elektronickým záznamom uťahovacieho momentu."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "2150",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 1,
+          "before": "mokrej vozovke",
+          "after": "mokrej, čistej vozovke po dlhšom súvislom daždi."
+        },
+        {
+          "position": 2,
+          "before": "suchej vozovke",
+          "after": "suchej a čistej asfaltovej vozovke."
+        },
+        {
+          "position": 3,
+          "before": "vozovke po dlhotrvajúcom suchu.",
+          "after": "mierne vlhkej vozovke bez prachu a mastnoty."
+        },
+        {
+          "position": 4,
+          "before": "suchej vozovke s hrubým povrchom.",
+          "after": "čistej a suchej betónovej vozovke."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "2152",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 3,
+          "before": "odpor vzduchu, ktorý je vždy nezávislý od rýchlosti.",
+          "after": "aerodynamického odporu."
+        },
+        {
+          "position": 4,
+          "before": "brzdná sila, ktorá pôsobí trvalo aj bez použitia bŕzd.",
+          "after": "vztlaková."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "2156",
+      "decision": "official_key_accepted",
+      "edits": [],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "2157",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 2,
+          "before": "brzdiť v zákrute",
+          "after": "začať brzdiť až po nájazde do zákruty, aj keď bolo možné bezpečne spomaliť pred ňou."
+        },
+        {
+          "position": 3,
+          "before": "v zákrute prudko brzdiť a pri výjazde uvoľniť plyn.",
+          "after": "zákrutu prechádzať s vyradeným prevodovým stupňom, aby kolesá neboli brzdené motorom."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "2159",
+      "decision": "needs_user_review",
+      "edits": [],
+      "notes": [
+        "Source answer accepted. Only two distinct natural wrong responses remain: nemení sa / klesá. The previous third and fourth were semantic duplicates. Please confirm using the two original official distractors instead of forcing four."
+      ]
+    },
+    {
+      "id": "2160",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 2,
+          "before": "úpravou hmotnosti pri konštrukcii vozidla",
+          "after": "zmenou nastavenia posilňovača riadenia pri nezmenenej rýchlosti a polomere zákruty"
+        },
+        {
+          "position": 4,
+          "before": "zmenou tlaku v pneumatikách",
+          "after": "zapnutím tempomatu pri zachovaní rovnakej rýchlosti jazdy"
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "2168",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 1,
+          "before": "nesprávna geometria",
+          "after": "správne nastavená geometria kolies"
+        },
+        {
+          "position": 2,
+          "before": "porucha riadenia",
+          "after": "riadenie bez nadmerných vôlí a poškodenia"
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-09-131",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 2,
+          "before": "vypnutom motore, preto ho zapojíme pred naštartovaním.",
+          "after": "stojacom vozidle, preto ho používame namiesto parkovacej brzdy."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-09-135",
+      "decision": "official_key_accepted",
+      "edits": [],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication.",
+        "User requested two distractors. These are authored alternatives checked against §11(3)(a–b), not verified original exam distractors."
+      ]
+    },
+    {
+      "id": "pdf-09-137",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 4,
+          "before": "brzdnú dráhu vždy nulovú, ak má príves vlastné brzdy.",
+          "after": "účinnosť prevádzkových bŕzd nezávislú od technického stavu prípojného vozidla."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-10-077",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 1,
+          "before": "diagonálne (bias-ply) pneumatiky.",
+          "after": "diagonálne (BIAS-PLY)."
+        },
+        {
+          "position": 2,
+          "before": "pneumatiky s dušou bez ohľadu na konštrukciu kostry.",
+          "after": "vybavené dušou, bez ohľadu na konštrukciu kostry."
+        },
+        {
+          "position": 3,
+          "before": "pneumatiky s najnižším tlakom vzduchu bez ohľadu na predpis výrobcu.",
+          "after": "nahustené vždy pod tlak odporúčaný výrobcom."
+        },
+        {
+          "position": 4,
+          "before": "pneumatiky so silne poškodenou kostrou.",
+          "after": "s nadmerne opotrebovaným dezénom, najmä na mokrej vozovke."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-10-122",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 2,
+          "before": "zlyhanie olejového čerpadla.",
+          "after": "Úplné zastavenie olejového čerpadla."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-10-123",
+      "decision": "official_key_accepted",
+      "edits": [],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-10-132",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 1,
+          "before": "môžeme dopĺňať pri bežiacom motore bez rizika poškodenia.",
+          "after": "môžeme dopĺňať chladiacu kvapalinu pri bežiacom motore vždy bez rizika poškodenia."
+        },
+        {
+          "position": 2,
+          "before": "treba dopĺňať len pri maximálnych otáčkach motora.",
+          "after": "sa musí vždy dopĺňať iba čistá voda bez akýchkoľvek prísad, aj pri mraze."
+        },
+        {
+          "position": 3,
+          "before": "chladiaca kvapalina sa dopĺňa namiesto motorového oleja.",
+          "after": "stačí dopĺňať iba nemrznúci koncentrát bez ohľadu na požadovaný pomer riedenia."
+        },
+        {
+          "position": 4,
+          "before": "máme otvoriť tlakový uzáver pri horúcom motore a rýchlo naliať studenú vodu.",
+          "after": "môžeme ihneď naliať studenú vodu po otvorení tlakového uzáveru horúceho motora."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-10-133",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 2,
+          "before": "Je to palivo používané výhradne v dvojtaktných motoroch.",
+          "after": "Je to minerálny olej určený na mazanie ložísk motora."
+        },
+        {
+          "position": 3,
+          "before": "Je to plyn vznikajúci pri spaľovaní benzínu.",
+          "after": "Je to prášková prísada, ktorá sa s vodou nemieša a používa sa na utesnenie chladiča."
+        },
+        {
+          "position": 4,
+          "before": "Je to brzdové obloženie vyrobené z kovu.",
+          "after": "Je to látka, ktorá po zmiešaní s vodou zvyšuje teplotu jej tuhnutia."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-10-134",
+      "decision": "official_key_accepted",
+      "edits": [],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    },
+    {
+      "id": "pdf-10-139",
+      "decision": "official_key_accepted",
+      "edits": [
+        {
+          "position": 1,
+          "before": "v nízkych otáčkach má vždy vyšší výkon než atmosférický motor.",
+          "after": "v nízkych otáčkach vždy s vyšším výkonom než porovnateľný motor s atmosférickým nasávaním."
+        },
+        {
+          "position": 2,
+          "before": "v nízkych otáčkach nemôže nasávať vzduch.",
+          "after": "v nízkych otáčkach bez prívodu vzduchu do valcov."
+        },
+        {
+          "position": 3,
+          "before": "v nízkych otáčkach sa turbodúchadlo vždy otáča najvyššou rýchlosťou.",
+          "after": "v nízkych otáčkach vždy s maximálnymi otáčkami turbodúchadla."
+        },
+        {
+          "position": 4,
+          "before": "v nízkych otáčkach pracuje ako vznetový motor bez ohľadu na konštrukciu.",
+          "after": "v nízkych otáčkach vždy s nižšou spotrebou paliva než atmosférický motor, nezávisle od zaťaženia."
+        }
+      ],
+      "notes": [
+        "Official answer accepted by the user for exam preparation; source key unchanged.",
+        "Remaining distractors individually checked for sentence fit, competing correct responses and semantic duplication."
+      ]
+    }
+  ],
+  "revision5_resolution": {
+    "id": "2159",
+    "pdf_id": "09-010",
+    "decision": "official_key_accepted",
+    "distractor_policy": "fixed_two",
+    "notes": "User assent interpreted as acceptance of the proposed two-original-option exception; this interpretation was stated in the response. 09-135 remains separately recorded as two authored, legally checked options."
+  }
+}

@@ -1,0 +1,251 @@
+[
+  {
+    "id": "1181",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": [
+      {
+        "option": 2,
+        "issue": "The double negative forbids always reversing without reverse lights; this can be read as a real safety or lighting obligation, while the supplied reason addresses the opposite proposition.",
+        "replacement": "zaradiť spätný chod až po zastavení vozidla."
+      }
+    ]
+  },
+  {
+    "id": "1047",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1055",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1110",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "pdf-07-018",
+    "source_file": "part4b",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1146",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": [
+      {
+        "option": 2,
+        "issue": "This broad prohibition can describe a genuine duty toward a following driver in some overtaking situations; it lacks a condition that makes the assertion clearly false.",
+        "replacement": "pokračovať v jazde za predchádzaným vozidlom, kým nemá bezpečný priestor na predídenie."
+      },
+      {
+        "option": 3,
+        "issue": "Substantially duplicates option 1: both forbid increasing speed during overtaking, option 3 adding a safety qualifier.",
+        "replacement": "počkať za pomalším vozidlom, kým sa cesta neuvoľní na bezpečné predídenie."
+      }
+    ]
+  },
+  {
+    "id": "1040",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1116",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": [
+      {
+        "option": 3,
+        "issue": "Stopping in the right lane and using hazard lights can be a lawful response in a standing queue; the option omits the position needed to establish failure to create the corridor.",
+        "replacement": "zastaviť uprostred rozhrania jazdných pruhov, aj keď tým znemožní vytvorenie záchranárskej uličky."
+      }
+    ]
+  },
+  {
+    "id": "1159",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1059",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "pdf-09-133",
+    "source_file": "part5",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1042",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1053",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1180",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": [
+      {
+        "option": 2,
+        "issue": "The indicator alternative repeats option 1 with a narrower condition; both claim indicating a direction is forbidden.",
+        "replacement": "zastaviť otáčanie, ak by pokračovaním ohrozil vozidlo za sebou."
+      }
+    ]
+  },
+  {
+    "id": "2129",
+    "source_file": "part4b",
+    "image_inspected": null,
+    "issues": [
+      {
+        "option": 2,
+        "issue": "Options 1–4 all describe approved compliant equipment or modifications; options 2 and 3 in particular overlap as approved parts with type conformity, reducing material distinctness.",
+        "replacement": "má správne upevnený náklad, ktorý nezakrýva svetlá ani evidenčné číslo."
+      }
+    ]
+  },
+  {
+    "id": "1071",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1196",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1155",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": [
+      {
+        "option": 3,
+        "issue": "The preposition and exception produce a confusing and internally mismatched assertion: overtaking in the left lane and an exception for overtaking from the right.",
+        "replacement": "po ľavom jazdnom pruhu na prehľadnej ceste za každých okolností."
+      }
+    ]
+  },
+  {
+    "id": "1149",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": [
+      {
+        "option": 3,
+        "issue": "Option 3 substantially repeats option 1: both say the overtaken driver must not reduce speed.",
+        "replacement": "zapnúť stretávacie svetlomety za zníženej viditeľnosti."
+      },
+      {
+        "option": 4,
+        "issue": "Stopping on the shoulder during an overtaking maneuver could itself create a hazard; it needs a clearly safe condition rather than an unqualified categorical assertion.",
+        "replacement": "udržiavať primeranú stálu rýchlosť, ak ho iné vozidlo bezpečne predchádza."
+      }
+    ]
+  },
+  {
+    "id": "2344",
+    "source_file": "part5",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1031",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1045",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "2210",
+    "source_file": "part5",
+    "image_inspected": null,
+    "issues": [
+      {
+        "option": 1,
+        "issue": "The compound answer includes the true prohibition on sharply turning, while adjoining a contrary braking command; option 2 uses the same mixed-true-duty construction. Both are confusing and structurally overlapping.",
+        "replacement": "udržiavať rovnomernú rýchlosť, ak to stav vozovky umožňuje."
+      },
+      {
+        "option": 2,
+        "issue": "This asserts two correct prohibitions and appends an incorrect steering command, so it overlaps the keyed answer instead of being a clean alternative.",
+        "replacement": "ponechať si väčší odstup od vozidla pred sebou."
+      }
+    ]
+  },
+  {
+    "id": "pdf-10-075",
+    "source_file": "part5",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1158",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1190",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": [
+      {
+        "option": 4,
+        "issue": "Options 2 and 4 are semantic duplicates: both prohibit the crossing itself but permit a maneuver in its immediate vicinity.",
+        "replacement": "na každom parkovisku bez ohľadu na jeho usporiadanie."
+      }
+    ]
+  },
+  {
+    "id": "1048",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1160",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1147",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  },
+  {
+    "id": "1203",
+    "source_file": "part1",
+    "image_inspected": null,
+    "issues": []
+  }
+]
