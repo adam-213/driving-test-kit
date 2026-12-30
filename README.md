@@ -8,15 +8,15 @@ Open **autoskolatest-offline.html** in a desktop browser. That one file includes
 
 ## Use the test
 
-- **Rozšírená banka** uses reviewed questions from the expanded bank. Most questions have four banked distractors; approved two-option exceptions use both wrong answers. The test randomly selects two, adds the source correct answer, and shuffles the three choices.
-- **Pôvodné verejné otázky** uses the original 956 public-test IDs and their original three choices. The selected licence category applies to both modes.
+- **Rozšírená** uses reviewed questions from the expanded bank. Most questions have four banked distractors; approved two-option exceptions use both wrong answers. The test randomly selects two, adds the source correct answer, and shuffles the three choices.
+- **Len verejné testy MV SR** uses the original 956 public-test IDs and their original three choices. The selected licence category applies to both modes.
 - **Skupina vodičského oprávnenia** filters by A, B, BE, C, CE, D, DE or T, with B selected initially. **Všetky skupiny** includes every eligible category. A blank category cell in the PDF applies to every category. The displayed pool count updates with category, mode and topic.
 - Choose **40 questions** for the source exam's ten-topic proportions and a 100-point total. Other counts from 1 to 200 are available, including practice within one topic.
 - **Kód testu** is the random seed. The same code, settings and bank version reproduce the questions and choice order. Change the code to rotate choices.
-- **Obmedziť podobné otázky** spreads questions across lexical clusters and reduces repeated illustrations and very similar stems. It is a soft preference, not a difficulty estimate.
+- **Menej podobných otázok** spreads questions across lexical clusters and reduces repeated illustrations and very similar stems. It is a soft preference, not a difficulty estimate.
 - The optional timer is 30 minutes. Answers remain editable until submission; expiry submits the test. Results show scores and the correct answers.
-- **Banka PDF** contains every original PDF question and correct answer, including rows excluded from scored tests.
-- Local browser storage remembers the most recent test when available. Unfinished tests offer **Pokračovať v poslednom teste**; submitted tests offer **Zobraziť výsledky posledného testu**. The last question’s next button becomes **Ukončiť a vyhodnotiť**. No answers are transmitted anywhere.
+- **Otázky z PDF** contains every original PDF question and correct answer, including rows excluded from scored tests.
+- Local browser storage remembers the most recent test when available. Unfinished tests offer **Pokračovať v poslednom teste**; submitted tests offer **Zobraziť výsledok posledného testu**. The last question’s next button becomes **Ukončiť a vyhodnotiť**. No answers are transmitted anywhere.
 
 `example-40-questions.html` is a printable test with seed `first-drive`. Expand its answer key before printing if you want the answers included.
 

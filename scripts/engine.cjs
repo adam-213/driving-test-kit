@@ -30,13 +30,13 @@
     return official?.choices.includes(text)?'official':'unknown';
   }
   function allocate(topics,n,capacities){
-    if(!Number.isInteger(n)||n<1||n>Object.values(capacities).reduce((a,b)=>a+b,0))throw Error('Počet otázok je mimo dostupného rozsahu.');
+    if(!Number.isInteger(n)||n<1||n>Object.values(capacities).reduce((a,b)=>a+b,0))throw Error('Zadajte počet otázok v dostupnom rozsahu.');
     const sum=topics.reduce((s,t)=>s+t.quota_40,0),a={};
     for(const t of topics)a[t.id]=Math.min(capacities[t.id]||0,Math.floor(n*t.quota_40/sum));
     while(Object.values(a).reduce((s,v)=>s+v,0)<n){
       const available=topics.filter(t=>a[t.id]<(capacities[t.id]||0));
       available.sort((t,u)=>(n*u.quota_40/sum-a[u.id])-(n*t.quota_40/sum-a[t.id])||t.id-u.id);
-      if(!available.length)throw Error('Nedostatok otázok.');a[available[0].id]++;
+      if(!available.length)throw Error('Nie je dosť otázok.');a[available[0].id]++;
     }
     return a;
   }
@@ -58,7 +58,7 @@
         const q=candidates.splice(ix,1)[0];groups.add(q.duplicate_group);near.add(q.id);for(const id of q.similar_ids||[])near.add(id);clusters[q.cluster]=(clusters[q.cluster]||0)+1;
         let optionsForQuestion;
         if(useExpanded){
-          if(!Array.isArray(q.distractors)||![2,4].includes(q.distractors.length))throw Error('Otázka nemá platnú banku nesprávnych možností.');
+          if(!Array.isArray(q.distractors)||![2,4].includes(q.distractors.length))throw Error('Otázka nemá platné nesprávne možnosti.');
           const picked=shuffle(q.distractors,r).slice(0,2);
           optionsForQuestion=[{text:q.answer,correct:true},...picked.map(d=>({text:d.text,correct:false}))];
         }else optionsForQuestion=q.choices.map((text,j)=>({text,correct:j===q.correct_index}));

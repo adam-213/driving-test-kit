@@ -27962,7 +27962,7 @@
       "review_image_inspected": false,
       "cluster": 7,
       "similar_ids": [],
-      "law_change_note": "Samovyvažovacie vozidlo a kolobežka s pomocným motorčekom sú po novom „malé elektrické vozidlá“ a bicykel s pomocným motorčekom má vlastnú definíciu (§ 2 ods. 2). Medzi nemotorové vozidlá podľa novej definície nepatria."
+      "law_change_note": "Samovyvažovacie vozidlo a kolobežka s pomocným motorčekom už nie sú nemotorové vozidlá, ale „malé elektrické vozidlá“. Bicykel s takýmto elektrickým motorčekom sa naďalej považuje za bicykel, teda nemotorové vozidlo (§ 2 ods. 2)."
     },
     {
       "id": "pdf-01-018",
@@ -32914,7 +32914,7 @@
       "review_image_inspected": false,
       "cluster": 3,
       "similar_ids": [],
-      "law_change_note": "Zákaz na križovatke s riadenou premávkou sa už vzťahuje len na cúvanie (§ 22 ods. 5). Zákaz otáčania sa z tohto ustanovenia vypustil."
+      "law_change_note": "Zákaz na križovatke s riadenou premávkou sa už vzťahuje len na cúvanie (§ 22 ods. 5). Zákaz otáčania už toto ustanovenie neobsahuje."
     },
     {
       "id": "pdf-01-190",
@@ -86811,7 +86811,7 @@
       ],
       "distractor_policy": "rotate_four",
       "distractor_count": 4,
-      "practice_note": "Oficiálna odpoveď uvádza všeobecné pravidlo; právne predpisy obsahujú výnimky. V tomto cvičnom teste sa zachováva zdrojová odpoveď.",
+      "practice_note": "Oficiálna odpoveď uvádza všeobecné pravidlo; právne predpisy obsahujú výnimky. Cvičný test uznáva odpoveď zo zdroja.",
       "historical_review_notes": [
         "Travel-to-vehicle rules include potential ferry or train sleeper exceptions omitted by the source stem."
       ],
@@ -91134,7 +91134,7 @@
       ],
       "distractor_policy": "rotate_four",
       "distractor_count": 4,
-      "practice_note": "Oficiálna odpoveď uvádza všeobecné pravidlo; právne predpisy obsahujú výnimky. V tomto cvičnom teste sa zachováva zdrojová odpoveď.",
+      "practice_note": "Oficiálna odpoveď uvádza všeobecné pravidlo; právne predpisy obsahujú výnimky. Cvičný test uznáva odpoveď zo zdroja.",
       "historical_review_notes": [
         "Wheel-wrench equipment requirements have category and repair-kit exceptions; verify snapshot scope."
       ],
@@ -91221,7 +91221,7 @@
       ],
       "distractor_policy": "rotate_four",
       "distractor_count": 4,
-      "practice_note": "Oficiálna odpoveď uvádza všeobecné pravidlo; právne predpisy obsahujú výnimky. V tomto cvičnom teste sa zachováva zdrojová odpoveď.",
+      "practice_note": "Oficiálna odpoveď uvádza všeobecné pravidlo; právne predpisy obsahujú výnimky. Cvičný test uznáva odpoveď zo zdroja.",
       "historical_review_notes": [
         "Wheel-wrench equipment requirements have category and repair-kit exceptions; verify snapshot scope."
       ],
@@ -150825,7 +150825,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
-      "law_change_note": "Samovyvažovacie vozidlo a kolobežka s pomocným motorčekom sú po novom „malé elektrické vozidlá“ a bicykel s pomocným motorčekom má vlastnú definíciu (§ 2 ods. 2). Medzi nemotorové vozidlá podľa novej definície nepatria.",
+      "law_change_note": "Samovyvažovacie vozidlo a kolobežka s pomocným motorčekom už nie sú nemotorové vozidlá, ale „malé elektrické vozidlá“. Bicykel s takýmto elektrickým motorčekom sa naďalej považuje za bicykel, teda nemotorové vozidlo (§ 2 ods. 2).",
       "expanded_matches": [
         "pdf-01-015"
       ]
@@ -156419,7 +156419,7 @@
       "choices": null,
       "choice_source": null,
       "official_matches": [],
-      "law_change_note": "Zákaz na križovatke s riadenou premávkou sa už vzťahuje len na cúvanie (§ 22 ods. 5). Zákaz otáčania sa z tohto ustanovenia vypustil.",
+      "law_change_note": "Zákaz na križovatke s riadenou premávkou sa už vzťahuje len na cúvanie (§ 22 ods. 5). Zákaz otáčania už toto ustanovenie neobsahuje.",
       "expanded_matches": [
         "pdf-01-188"
       ]
