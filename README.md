@@ -2,6 +2,8 @@
 
 **Try it online: https://adam-213.github.io/driving-test-kit/**
 
+**Vlastná kópia na vašom účte GitHub:** [návod v troch krokoch](vlastna-kopia/NAVOD.md) (host your own copy; guide in Slovak)
+
 Open **autoskolatest-offline.html** in a desktop browser. That one file includes all questions, answer choices and images needed by the app. It works offline without an account, API key, installation or hosting. The interface and questions are Slovak.
 
 `index.html` is the same app for web hosting such as GitHub Pages. It loads pictures from `images/` and `official_images/` as needed instead of embedding them, so keep it beside those folders.

@@ -1,7 +1,8 @@
 {
+  ".gitattributes": "b1d20134b80ff00d72204c27673e56217b8cc964acc69f92748ec518d9f73419",
   ".gitignore": "2af77811cc264f5e9d48d293eb92eb40d2019e896de98eacc2d905fd19c03edc",
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "README.md": "2175a969066df88bde6b8e399e7b8d6c00cbe80a7405b336444b366945c230ea",
+  "README.md": "57e8a06a357104f1156ab26ae6a74b044860b9a95f93953ce1972bbfa83946d3",
   "VALIDATION.md": "fc2fe7707a8e81119a4c0b91949636f3118d6d5631484edfeb4e82e9586d3679",
   "authoring/INSTRUCTIONS.md": "511057dc5ee34cfa40102305b20bdb06a04d52e55daae0edd4b0ba3be7246004",
   "authoring/README.md": "3032bb069895da7f3d487e5c4aba6d3fb84c4970ddba79b1cc055677a13030bf",
@@ -633,5 +634,8 @@
   "scripts/update_review_status.mjs": "f79338f97268d23bf9dbc91f96c50a371c7e330dd8313fa3997ae11cd281cac6",
   "scripts/update_workbook.mjs": "2376cde1ae66f5647f3244501933307d0b44efb1692aa371ff53154bddb8b8b4",
   "slovak-driving-question-bank.xlsx": "eac019c46ed06628502a792c5f89352f856a5abae789cf71ae3cc9e6acdb6c68",
-  "source.pdf": "4d139b112c24136d0c802327f433f92045c70aa60b890c0f84a432a0bbf5d0c9"
+  "source.pdf": "4d139b112c24136d0c802327f433f92045c70aa60b890c0f84a432a0bbf5d0c9",
+  "vlastna-kopia/NAVOD.md": "c983af8eca281843c1dce9eb895f7dfcffb693f556279b319344325ce731fa04",
+  "vlastna-kopia/vytvor-kopiu.ps1": "a9db9597b9d161af2dc16c5a622ff65d4bdd13951616751cf67b6cc8265ec394",
+  "vlastna-kopia/vytvor-kopiu.sh": "5b91f238cb8fe0af6408e37695bc0e9f43387a11cc18b17208c4657ae8effd19"
 }
